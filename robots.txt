@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://sefianerabehi-ai.github.io/AuraPDF/sitemap.xml
+Sitemap: https://aurapdf-three.vercel.app/sitemap.xml

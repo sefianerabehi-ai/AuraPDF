@@ -7,7 +7,7 @@
 **A blazing-fast, modern C++ desktop PDF reader & editor for Windows with fluid continuous scrolling, rich customization, built-in auto-updates, and Smart Assistant (Gemini AI).**
 
 <p>
-  <a href="https://sefianerabehi-ai.github.io/AuraPDF/">
+  <a href="https://aurapdf-three.vercel.app/">
     <img src="https://img.shields.io/badge/Official%20Website-Live-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" />
   </a>
   <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/latest">
@@ -31,7 +31,7 @@
 </p>
 
 <p>
-  <a href="https://sefianerabehi-ai.github.io/AuraPDF/"><strong>🌐 Visit Official Website</strong></a>
+  <a href="https://aurapdf-three.vercel.app/"><strong>🌐 Visit Official Website</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x64.exe"><strong>Direct Download (64-bit — Recommended)</strong></a>
   &nbsp;&bull;&nbsp;
@@ -161,7 +161,7 @@ Choose the installer that matches your version of Windows:
 | **Windows 64-bit (`x64`)** *(Recommended)* | Modern Windows 10 & Windows 11 64-bit PCs | `AuraPDF_Setup_1.0_x64.exe` | **16.53 MB** | `47A29FE6...A562B78` | [⬇️ Download x64](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x64.exe) |
 | **Windows 32-bit (`x86`)** | Legacy 32-bit Windows systems | `AuraPDF_Setup_1.0_x86.exe` | **14.96 MB** | `ADC42CC1...DBFA4B9A` | [⬇️ Download x86](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x86.exe) |
 
-> **Full Checksums:** Complete SHA-256 hashes are published on the [v1.0 Release page](https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0) and on the [Official Website](https://sefianerabehi-ai.github.io/AuraPDF/).
+> **Full Checksums:** Complete SHA-256 hashes are published on the [v1.0 Release page](https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0) and on the [Official Website](https://aurapdf-three.vercel.app/).
 
 ---
 
@@ -186,7 +186,7 @@ Choose the installer that matches your version of Windows:
 - **Internet Connection:** Optional (100% offline PDF reading & local processing; internet is used only when checking for updates or invoking Smart Assistant)
 
 ### Quick 3-Step Install
-1. Download **`AuraPDF_Setup_1.0_x64.exe`** (recommended for 64-bit Windows) or **`AuraPDF_Setup_1.0_x86.exe`** (for 32-bit Windows) from the [Official Website](https://sefianerabehi-ai.github.io/AuraPDF/) or [Latest Release](https://github.com/sefianerabehi-ai/AuraPDF/releases/latest).
+1. Download **`AuraPDF_Setup_1.0_x64.exe`** (recommended for 64-bit Windows) or **`AuraPDF_Setup_1.0_x86.exe`** (for 32-bit Windows) from the [Official Website](https://aurapdf-three.vercel.app/) or [Latest Release](https://github.com/sefianerabehi-ai/AuraPDF/releases/latest).
 2. Run the setup wizard *(if Windows SmartScreen shows a first-run notice for a new unsigned indie app, click **More info → Run anyway** — you can verify the SHA-256 hash beforehand)*.
 3. Launch **AuraPDF**—any future updates (`v1.1+`) can be installed smoothly in-place directly from the built-in updater.
 
@@ -196,7 +196,7 @@ Choose the installer that matches your version of Windows:
 
 Have a suggestion, found a bug, or want to request a feature? Please [open a GitHub Issue](https://github.com/sefianerabehi-ai/AuraPDF/issues).
 
-- **Official Website:** https://sefianerabehi-ai.github.io/AuraPDF/
+- **Official Website:** https://aurapdf-three.vercel.app/
 - **Author & Developer:** Sefiane Rabehi
 - **Email:** [rabehisefiane@gmail.com](mailto:rabehisefiane@gmail.com)
 - **License:** Proprietary Freeware — see [LICENSE](LICENSE) for full terms.
