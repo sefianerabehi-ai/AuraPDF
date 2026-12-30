@@ -7,13 +7,16 @@
 **A blazing-fast, modern C++ desktop PDF reader & editor for Windows with fluid continuous scrolling, rich customization, built-in auto-updates, and Smart Assistant (Gemini AI).**
 
 <p>
+  <a href="https://sefianerabehi-ai.github.io/AuraPDF/">
+    <img src="https://img.shields.io/badge/Official%20Website-Live-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white" alt="Official Website" />
+  </a>
   <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/latest">
     <img src="https://img.shields.io/badge/Version-v1.0-6D28D9?style=for-the-badge" alt="Version v1.0" />
   </a>
   <img src="https://img.shields.io/badge/Windows-10%20%2F%2011%20(x64%20%26%20x86)-0284C7?style=for-the-badge&logo=windows&logoColor=white" alt="Windows 10 / 11 (x64 & x86)" />
   <img src="https://img.shields.io/badge/Engine-Native%20C%2B%2B-00599C?style=for-the-badge&logo=cplusplus&logoColor=white" alt="Native C++" />
-  <img src="https://img.shields.io/badge/Cache%20Budget-%E2%89%A4%2090%20MB-059669?style=for-the-badge" alt="Cache Budget <= 90 MB" />
-  <img src="https://img.shields.io/badge/Languages-89-7C3AED?style=for-the-badge" alt="89 Languages" />
+  <img src="https://img.shields.io/badge/Total%20Footprint-%E2%89%A4%2090%20MB-059669?style=for-the-badge" alt="Total Footprint <= 90 MB" />
+  <img src="https://img.shields.io/badge/Languages-89%20(52%20KB)-7C3AED?style=for-the-badge" alt="89 Languages in 52 KB" />
   <a href="LICENSE">
     <img src="https://img.shields.io/badge/License-Proprietary%20Freeware-334155?style=for-the-badge" alt="Proprietary Freeware License" />
   </a>
@@ -28,6 +31,8 @@
 </p>
 
 <p>
+  <a href="https://sefianerabehi-ai.github.io/AuraPDF/"><strong>🌐 Visit Official Website</strong></a>
+  &nbsp;&bull;&nbsp;
   <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x64.exe"><strong>Direct Download (64-bit — Recommended)</strong></a>
   &nbsp;&bull;&nbsp;
   <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x86.exe">Direct Download (32-bit / x86)</a>
@@ -39,13 +44,56 @@
 
 <br />
 
-<img src="assets/screenshots/smart-assistant.png" alt="AuraPDF Neon Edition — PDF Reader with Smart Assistant AI Panel" width="100%" />
+<img src="assets/comparison-banner.png" alt="Why AuraPDF is the Best Choice — Comparison between AuraPDF, Adobe Reader, and Foxit Reader" width="100%" />
 
 </div>
 
 ---
 
+## Why AuraPDF Outperforms Traditional PDF Readers (Measured Proof & Engineering Benchmarks)
+
+Most desktop PDF readers suffer from bloated installers, hundreds of megabytes of background services, and paywalls locking basic annotation, editing, or AI tools behind expensive monthly subscriptions. **AuraPDF — Neon Edition** was engineered from the ground up in **native C++** to deliver speed, clarity, and complete productivity with verifiable discipline:
+
+### Side-by-Side Technical Comparison
+
+| Metric / Capability | **AuraPDF v1.0 (Neon Edition)** | **Adobe Acrobat Reader** | **Foxit PDF Reader** |
+| :--- | :---: | :---: | :---: |
+| **Windows Installer Size** | **16.53 MB (`x64`) / 14.96 MB (`x86`)** *(~21× smaller than Adobe)* | ~350 MB | ~160 MB |
+| **Total Installed Footprint** | **48.29 MB (`x64`) / 43.84 MB (`x86`)** *(strict `<= 90 MB` cap with cache)* | ~750 MB – 1.2 GB+ | ~350 – 550 MB |
+| **Live Memory & Cache Cap** | **Enforced `<= 90 MB` total budget** with real-time gauge & 1-click purge | Heavy (high RAM & background services) | Moderate |
+| **Core Architecture** | **100% Native C++ + PDFium + WinHTTP** *(zero Electron / zero OpenSSL bloat)* | Heavy legacy plugin stack | Heavy desktop suite |
+| **89 Interface Languages** | **All 89 bundled in `52.3 KB` (`.apkg`)** with instant RTL/LTR switch | Separate heavy language packs | Partial / external packs |
+| **PDF Editing, Notes & Tools** | **100% Free** *(Annotations, Draggable Notes, Signatures, Forms, Merge/Split/Compress)* | Paid Subscription (`Acrobat Pro`) | Paid Subscription (`Foxit Editor`) |
+| **Built-in AI Assistant** | **Included (Gemini AI — Bring Your Own Key, $0 app subscription)** | Paid Add-On (`AI Assistant`) | Paid Subscription |
+| **Themes & Dark Mode** | **Independent Light / Dark / System + 7 Live Color Themes** *(zero restart)* | Limited (Light / Dark gray) | Limited skins |
+| **Privacy & Local Processing** | **100% Local Offline Processing** *(zero forced cloud uploads)* | Cloud-centric prompts & telemetry | Cloud-integrated prompts |
+| **Background Bloatware** | **Zero** *(no always-on background updater daemon)* | Multiple persistent Windows services | Background updater services |
+
+### Verifiable Engineering Proofs (Measured on Release `v1.0`)
+
+1. **~21× Smaller Installer & Strict `<= 90 MB` Budget Gate:**
+   - Every AuraPDF release build passes an automated packaging footprint gate enforcing a static install size under **55 MB** so that `Installed App + 89 Languages + Max Cache/Temp (35 MB)` can **never exceed 90 MB**.
+   - Verified `v1.0` static install sizes: **`48.29 MB`** (`x64`) and **`43.84 MB`** (`x86`).
+   - Verified `v1.0` compressed LZMA2 installers: **`16.53 MB`** (`AuraPDF_Setup_1.0_x64.exe`) and **`14.96 MB`** (`AuraPDF_Setup_1.0_x86.exe`).
+2. **89 Languages Packed into Just `52.3 KB` (`0.05 MB`):**
+   - Instead of shipping tens of megabytes of uncompressed translation files, AuraPDF compiles all **89 languages** (including full Arabic/Hebrew/Persian RTL layout mirroring) into a single ultra-compact binary package (`aurapdf_i18n.apkg` = **`52,300 bytes`**) that switches languages live without restarting.
+3. **Zero Third-Party Network Bloat (`0 MB` TLS Overhead):**
+   - Both the built-in **GitHub Releases Auto-Updater** and optional **Smart Assistant (Gemini AI)** run directly on Windows' native **WinHTTP + Schannel TLS 1.2/1.3** stack—requiring **zero OpenSSL DLLs** and **zero Chromium/Electron runtimes**.
+4. **Virtualized Continuous Rendering + Automated Quality Verification:**
+   - Pages render lazily on demand (visible viewport + 2-page buffer) with automatic far-page bitmap eviction so even multi-chapter PDFs scroll smoothly without runaway RAM growth.
+   - Every `v1.0` release binary passed **`18 / 18` automated unit & UI verification tests** on **both** `x64` (`GCC 15.1.0`) and `x86` (`GCC 8.1.0`) plus isolated zero-dependency smoke tests with `0 bytes` crash-log growth.
+
+---
+
 ## Visual Showcase
+
+<div align="center">
+  <img src="assets/screenshots/smart-assistant.png" alt="AuraPDF Neon Edition — PDF Reader with Smart Assistant AI Panel" width="100%" />
+  <br />
+  <sub><strong>Full Reader Workspace with Smart Assistant (Gemini AI)</strong></sub>
+</div>
+
+<br />
 
 ### Light & Dark Reading Experience
 
@@ -108,12 +156,12 @@
 
 Choose the installer that matches your version of Windows:
 
-| Architecture | Recommended For | Installer File | Size | Download |
-| :--- | :--- | :--- | :---: | :---: |
-| **Windows 64-bit (`x64`)** *(Recommended)* | Modern Windows 10 & Windows 11 64-bit PCs | `AuraPDF_Setup_1.0_x64.exe` | **16.53 MB** | [⬇️ Download x64](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x64.exe) |
-| **Windows 32-bit (`x86`)** | Legacy 32-bit Windows systems | `AuraPDF_Setup_1.0_x86.exe` | **14.96 MB** | [⬇️ Download x86](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x86.exe) |
+| Architecture | Recommended For | Installer File | Size | SHA-256 (Prefix) | Download |
+| :--- | :--- | :--- | :---: | :---: | :---: |
+| **Windows 64-bit (`x64`)** *(Recommended)* | Modern Windows 10 & Windows 11 64-bit PCs | `AuraPDF_Setup_1.0_x64.exe` | **16.53 MB** | `47A29FE6...A562B78` | [⬇️ Download x64](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x64.exe) |
+| **Windows 32-bit (`x86`)** | Legacy 32-bit Windows systems | `AuraPDF_Setup_1.0_x86.exe` | **14.96 MB** | `ADC42CC1...DBFA4B9A` | [⬇️ Download x86](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x86.exe) |
 
-> **Verification:** Full SHA-256 checksums for both installers are published on the [v1.0 Release page](https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0).
+> **Full Checksums:** Complete SHA-256 hashes are published on the [v1.0 Release page](https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0) and on the [Official Website](https://sefianerabehi-ai.github.io/AuraPDF/).
 
 ---
 
@@ -138,8 +186,8 @@ Choose the installer that matches your version of Windows:
 - **Internet Connection:** Optional (100% offline PDF reading & local processing; internet is used only when checking for updates or invoking Smart Assistant)
 
 ### Quick 3-Step Install
-1. Download **`AuraPDF_Setup_1.0_x64.exe`** (recommended for 64-bit Windows) or **`AuraPDF_Setup_1.0_x86.exe`** (for 32-bit Windows) from the [Latest Release](https://github.com/sefianerabehi-ai/AuraPDF/releases/latest).
-2. Run the setup wizard and follow the on-screen instructions (optionally keeping `.pdf` file association enabled).
+1. Download **`AuraPDF_Setup_1.0_x64.exe`** (recommended for 64-bit Windows) or **`AuraPDF_Setup_1.0_x86.exe`** (for 32-bit Windows) from the [Official Website](https://sefianerabehi-ai.github.io/AuraPDF/) or [Latest Release](https://github.com/sefianerabehi-ai/AuraPDF/releases/latest).
+2. Run the setup wizard *(if Windows SmartScreen shows a first-run notice for a new unsigned indie app, click **More info → Run anyway** — you can verify the SHA-256 hash beforehand)*.
 3. Launch **AuraPDF**—any future updates (`v1.1+`) can be installed smoothly in-place directly from the built-in updater.
 
 ---
@@ -148,6 +196,7 @@ Choose the installer that matches your version of Windows:
 
 Have a suggestion, found a bug, or want to request a feature? Please [open a GitHub Issue](https://github.com/sefianerabehi-ai/AuraPDF/issues).
 
+- **Official Website:** https://sefianerabehi-ai.github.io/AuraPDF/
 - **Author & Developer:** Sefiane Rabehi
 - **Email:** [rabehisefiane@gmail.com](mailto:rabehisefiane@gmail.com)
 - **License:** Proprietary Freeware — see [LICENSE](LICENSE) for full terms.

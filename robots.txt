@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://sefianerabehi-ai.github.io/AuraPDF/sitemap.xml
