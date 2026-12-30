@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en" dir="ltr">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AuraPDF — Neon Edition | Blazing-Fast Native C++ PDF Reader &amp; Editor for Windows</title>
   <meta name="description" content="Download AuraPDF v1.0 (Neon Edition) for Windows 10/11 (64-bit &amp; 32-bit). Ultra-fast native C++ PDF reader &amp; editor with strict &lt;= 90 MB footprint, 16.5 MB installer, 89 languages, 7 live themes, Print Studio, and Gemini AI Smart Assistant — 100% free." />
-  <meta name="keywords" content="AuraPDF, PDF reader Windows, lightweight PDF editor, fast C++ PDF reader, Adobe Reader alternative, Foxit Reader alternative, free PDF annotator, Gemini AI PDF, Windows 11 PDF viewer, x64 x86 PDF reader" />
+  <meta name="keywords" content="AuraPDF, PDF reader Windows, lightweight PDF editor, fast C++ PDF reader, Adobe Reader alternative, Foxit Reader alternative, free PDF annotator, Gemini AI PDF, قارئ PDF, محرر PDF مجاني, lecteur PDF Windows gratuit" />
   <meta name="author" content="Sefiane Rabehi" />
   <meta name="robots" content="index, follow" />
   <link rel="canonical" href="https://aurapdf-three.vercel.app/" />
@@ -32,6 +32,7 @@
     "applicationCategory": "UtilitiesApplication",
     "softwareVersion": "1.0",
     "fileSize": "16.53MB",
+    "inLanguage": ["en", "ar", "fr"],
     "downloadUrl": "https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x64.exe",
     "url": "https://aurapdf-three.vercel.app/",
     "image": "https://aurapdf-three.vercel.app/assets/logo.png",
@@ -54,7 +55,6 @@
       --bg-0: #070815;
       --bg-1: #0d1025;
       --card: rgba(20, 25, 52, 0.72);
-      --card-solid: #121731;
       --border: rgba(139, 92, 246, 0.28);
       --border-soft: rgba(255, 255, 255, 0.10);
       --text: #f8fafc;
@@ -63,16 +63,13 @@
       --accent-2: #2563eb;
       --cyan: #22d3ee;
       --emerald: #10b981;
-      --rose: #f43f5e;
-      --amber: #f59e0b;
       --radius: 18px;
-      --shadow: 0 24px 60px rgba(3, 5, 18, 0.6);
     }
 
     * { box-sizing: border-box; margin: 0; padding: 0; }
     html { scroll-behavior: smooth; }
     body {
-      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Arial, sans-serif;
+      font-family: "Segoe UI", -apple-system, BlinkMacSystemFont, Roboto, "Helvetica Neue", Tahoma, Arial, sans-serif;
       background:
         radial-gradient(1200px 600px at 15% -10%, rgba(124, 58, 237, 0.28), transparent 60%),
         radial-gradient(900px 520px at 85% 0%, rgba(37, 99, 235, 0.24), transparent 55%),
@@ -82,9 +79,14 @@
       line-height: 1.65;
       overflow-x: hidden;
     }
+    html[dir="rtl"] body {
+      font-family: "Segoe UI", Tahoma, "Cairo", Arial, sans-serif;
+      line-height: 1.78;
+    }
 
     a { color: inherit; text-decoration: none; }
     img { max-width: 100%; display: block; }
+    .ltr-num { unicode-bidi: isolate; direction: ltr; display: inline-block; }
 
     .container {
       width: 100%;
@@ -99,7 +101,7 @@
       top: 0;
       z-index: 50;
       backdrop-filter: blur(18px);
-      background: rgba(7, 8, 21, 0.78);
+      background: rgba(7, 8, 21, 0.80);
       border-bottom: 1px solid var(--border-soft);
     }
     .nav-inner {
@@ -107,15 +109,16 @@
       align-items: center;
       justify-content: space-between;
       height: 70px;
-      gap: 16px;
+      gap: 14px;
     }
     .brand {
       display: flex;
       align-items: center;
-      gap: 12px;
+      gap: 11px;
       font-weight: 800;
       font-size: 1.15rem;
       letter-spacing: -0.02em;
+      flex-shrink: 0;
     }
     .brand img {
       width: 38px;
@@ -135,21 +138,57 @@
     .nav-links {
       display: flex;
       align-items: center;
-      gap: 24px;
+      gap: 20px;
       color: var(--muted);
-      font-size: 0.94rem;
+      font-size: 0.92rem;
       font-weight: 600;
     }
     .nav-links a:hover { color: #ffffff; }
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      flex-shrink: 0;
+    }
+
+    /* Trilingual Switcher Pill */
+    .lang-switcher {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.06);
+      border: 1px solid rgba(255, 255, 255, 0.14);
+      direction: ltr;
+    }
+    .lang-btn {
+      border: none;
+      background: transparent;
+      color: #cbd5e1;
+      font-size: 0.78rem;
+      font-weight: 700;
+      padding: 5px 10px;
+      border-radius: 999px;
+      cursor: pointer;
+      transition: all 0.16s ease;
+    }
+    .lang-btn:hover { color: #ffffff; }
+    .lang-btn.active {
+      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
+      color: #ffffff;
+      box-shadow: 0 3px 12px rgba(99, 102, 241, 0.45);
+    }
+
     .nav-cta {
-      padding: 9px 18px;
+      padding: 9px 16px;
       border-radius: 12px;
       font-weight: 700;
-      font-size: 0.9rem;
+      font-size: 0.88rem;
       color: #ffffff !important;
       background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
       box-shadow: 0 6px 22px rgba(99, 102, 241, 0.4);
       transition: transform 0.16s ease, box-shadow 0.16s ease;
+      white-space: nowrap;
     }
     .nav-cta:hover {
       transform: translateY(-1px);
@@ -158,7 +197,7 @@
 
     /* Hero */
     .hero {
-      padding: 68px 0 42px;
+      padding: 64px 0 42px;
       text-align: center;
     }
     .hero-badge {
@@ -180,14 +219,16 @@
       border-radius: 50%;
       background: var(--emerald);
       box-shadow: 0 0 10px var(--emerald);
+      flex-shrink: 0;
     }
     .hero h1 {
-      font-size: clamp(2.3rem, 5vw, 3.85rem);
+      font-size: clamp(2.15rem, 4.8vw, 3.7rem);
       font-weight: 900;
-      letter-spacing: -0.03em;
-      line-height: 1.12;
+      letter-spacing: -0.025em;
+      line-height: 1.18;
       margin-bottom: 18px;
     }
+    html[dir="rtl"] .hero h1 { letter-spacing: 0; line-height: 1.28; }
     .grad-text {
       background: linear-gradient(95deg, #c4b5fd 0%, #60a5fa 48%, #22d3ee 100%);
       -webkit-background-clip: text;
@@ -195,10 +236,10 @@
       background-clip: text;
     }
     .hero-sub {
-      max-width: 760px;
+      max-width: 780px;
       margin: 0 auto 30px;
       color: #cbd5e1;
-      font-size: 1.12rem;
+      font-size: 1.1rem;
     }
 
     .cta-row {
@@ -215,7 +256,7 @@
       padding: 15px 28px;
       border-radius: 14px;
       font-weight: 800;
-      font-size: 1.03rem;
+      font-size: 1.02rem;
       color: #ffffff;
       background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 55%, #0284c7 100%);
       box-shadow: 0 14px 36px rgba(79, 70, 229, 0.48), inset 0 1px 0 rgba(255,255,255,0.28);
@@ -232,7 +273,7 @@
       padding: 15px 24px;
       border-radius: 14px;
       font-weight: 700;
-      font-size: 0.98rem;
+      font-size: 0.96rem;
       color: #e2e8f0;
       background: rgba(255, 255, 255, 0.06);
       border: 1px solid rgba(255, 255, 255, 0.16);
@@ -245,7 +286,7 @@
     }
     .cta-meta {
       color: var(--muted);
-      font-size: 0.86rem;
+      font-size: 0.87rem;
       margin-bottom: 38px;
     }
     .cta-meta a { color: #a5b4fc; text-decoration: underline; }
@@ -266,7 +307,7 @@
       backdrop-filter: blur(12px);
     }
     .stat-val {
-      font-size: 1.7rem;
+      font-size: 1.65rem;
       font-weight: 900;
       letter-spacing: -0.02em;
       background: linear-gradient(135deg, #ffffff, #a5b4fc);
@@ -278,14 +319,14 @@
       font-size: 0.82rem;
       color: var(--muted);
       font-weight: 600;
-      margin-top: 2px;
+      margin-top: 3px;
     }
 
     /* Section Headings */
     section { padding: 56px 0; }
     .sec-head {
       text-align: center;
-      max-width: 760px;
+      max-width: 780px;
       margin: 0 auto 36px;
     }
     .sec-kicker {
@@ -294,21 +335,23 @@
       font-size: 0.82rem;
       font-weight: 800;
       text-transform: uppercase;
-      letter-spacing: 0.12em;
+      letter-spacing: 0.10em;
       margin-bottom: 8px;
     }
+    html[dir="rtl"] .sec-kicker { letter-spacing: 0; text-transform: none; font-size: 0.9rem; }
     .sec-head h2 {
       font-size: clamp(1.7rem, 3.2vw, 2.5rem);
       font-weight: 900;
-      letter-spacing: -0.025em;
+      letter-spacing: -0.02em;
       margin-bottom: 10px;
     }
+    html[dir="rtl"] .sec-head h2 { letter-spacing: 0; }
     .sec-head p {
       color: var(--muted);
       font-size: 1.02rem;
     }
 
-    /* Glowing Frame for Banners & Screenshots */
+    /* Glowing Frame */
     .glow-frame {
       position: relative;
       border-radius: 20px;
@@ -322,7 +365,7 @@
       cursor: zoom-in;
     }
 
-    /* Benchmarks Bars */
+    /* Benchmark Bars */
     .bench-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -350,6 +393,7 @@
     .bar-meta {
       display: flex;
       justify-content: space-between;
+      gap: 8px;
       font-size: 0.88rem;
       font-weight: 700;
       margin-bottom: 6px;
@@ -360,15 +404,12 @@
       background: rgba(255, 255, 255, 0.08);
       overflow: hidden;
     }
-    .bar-fill {
-      height: 100%;
-      border-radius: 999px;
-    }
+    .bar-fill { height: 100%; border-radius: 999px; }
     .bar-aura { background: linear-gradient(90deg, #10b981, #22d3ee); }
     .bar-foxit { background: linear-gradient(90deg, #f59e0b, #fb923c); }
     .bar-adobe { background: linear-gradient(90deg, #ef4444, #f43f5e); }
 
-    /* Comparison Matrix Table */
+    /* Comparison Table */
     .table-wrap {
       margin-top: 28px;
       overflow-x: auto;
@@ -384,7 +425,7 @@
     }
     table.cmp th, table.cmp td {
       padding: 14px 18px;
-      text-align: left;
+      text-align: start;
       border-bottom: 1px solid rgba(255,255,255,0.07);
     }
     table.cmp thead th {
@@ -402,7 +443,7 @@
     .bad { color: #fb7185; font-weight: 700; }
     .mid { color: #fbbf24; font-weight: 700; }
 
-    /* Proof Pills */
+    /* Proof Cards */
     .proof-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -421,10 +462,7 @@
       margin-bottom: 6px;
       color: #e0e7ff;
     }
-    .proof-card p {
-      font-size: 0.87rem;
-      color: var(--muted);
-    }
+    .proof-card p { font-size: 0.87rem; color: var(--muted); }
 
     /* Interactive Gallery */
     .tabs {
@@ -460,7 +498,7 @@
       font-size: 0.95rem;
     }
 
-    /* Features Grid */
+    /* Feature Grid */
     .feat-grid {
       display: grid;
       grid-template-columns: repeat(4, 1fr);
@@ -488,15 +526,8 @@
       background: linear-gradient(135deg, rgba(124, 58, 237, 0.30), rgba(37, 99, 235, 0.25));
       border: 1px solid rgba(167, 139, 250, 0.35);
     }
-    .feat-card h3 {
-      font-size: 1.03rem;
-      font-weight: 800;
-      margin-bottom: 8px;
-    }
-    .feat-card p {
-      color: var(--muted);
-      font-size: 0.89rem;
-    }
+    .feat-card h3 { font-size: 1.03rem; font-weight: 800; margin-bottom: 8px; }
+    .feat-card p { color: var(--muted); font-size: 0.89rem; }
 
     /* Download Section */
     .dl-grid {
@@ -525,7 +556,7 @@
     }
     .dl-top h3 { font-size: 1.22rem; font-weight: 800; }
     .tag-rec {
-      font-size: 0.74rem;
+      font-size: 0.76rem;
       font-weight: 800;
       padding: 4px 10px;
       border-radius: 999px;
@@ -534,7 +565,7 @@
       color: #6ee7b7;
     }
     .tag-leg {
-      font-size: 0.74rem;
+      font-size: 0.76rem;
       font-weight: 700;
       padding: 4px 10px;
       border-radius: 999px;
@@ -555,6 +586,7 @@
       font-size: 0.74rem;
       color: #94a3b8;
       overflow: hidden;
+      direction: ltr;
     }
     .hash-box code {
       overflow: hidden;
@@ -621,15 +653,18 @@
     }
     footer a:hover { color: #ffffff; }
 
+    @media (max-width: 1040px) {
+      .nav-links { display: none; }
+    }
     @media (max-width: 980px) {
       .stats-grid { grid-template-columns: repeat(3, 1fr); }
       .feat-grid, .proof-grid { grid-template-columns: repeat(2, 1fr); }
       .bench-grid, .dl-grid { grid-template-columns: 1fr; }
-      .nav-links { display: none; }
     }
-    @media (max-width: 560px) {
+    @media (max-width: 580px) {
       .stats-grid { grid-template-columns: repeat(2, 1fr); }
       .feat-grid, .proof-grid { grid-template-columns: 1fr; }
+      .brand .pill, .nav-cta { display: none; }
     }
   </style>
 </head>
@@ -641,17 +676,24 @@
       <a class="brand" href="#">
         <img src="assets/logo.png" alt="AuraPDF Icon" />
         <span>AuraPDF</span>
-        <span class="pill">Neon Edition &bull; v1.0</span>
+        <span class="pill ltr-num">Neon Edition &bull; v1.0</span>
       </a>
       <nav class="nav-links">
-        <a href="#why-aurapdf">Why AuraPDF</a>
-        <a href="#benchmarks">Proof &amp; Stats</a>
-        <a href="#showcase">Screenshots</a>
-        <a href="#features">Features</a>
-        <a href="#download">Download</a>
+        <a href="#why-aurapdf" data-i18n="nav_why">Why AuraPDF</a>
+        <a href="#benchmarks" data-i18n="nav_proof">Proof &amp; Stats</a>
+        <a href="#showcase" data-i18n="nav_shots">Screenshots</a>
+        <a href="#features" data-i18n="nav_features">Features</a>
+        <a href="#download" data-i18n="nav_download">Download</a>
         <a href="https://github.com/sefianerabehi-ai/AuraPDF" target="_blank" rel="noopener">GitHub</a>
       </nav>
-      <a class="nav-cta" href="#download">Download Free</a>
+      <div class="nav-actions">
+        <div class="lang-switcher" role="group" aria-label="Language Switcher">
+          <button class="lang-btn active" data-lang="en">EN</button>
+          <button class="lang-btn" data-lang="ar">العربية</button>
+          <button class="lang-btn" data-lang="fr">FR</button>
+        </div>
+        <a class="nav-cta" href="#download" data-i18n="nav_cta">Download Free</a>
+      </div>
     </div>
   </header>
 
@@ -660,12 +702,12 @@
     <div class="container">
       <div class="hero-badge">
         <span class="dot"></span>
-        <span>v1.0 Official Release &bull; Windows 10 &amp; 11 (64-bit &amp; 32-bit) &bull; Freeware</span>
+        <span data-i18n="hero_badge">v1.0 Official Release &bull; Windows 10 &amp; 11 (64-bit &amp; 32-bit) &bull; Freeware</span>
       </div>
 
-      <h1>The Ultra-Fast Native C++ PDF Reader<br /><span class="grad-text">Built to Replace Bloated Suites</span></h1>
+      <h1 data-i18n-html="hero_title">The Ultra-Fast Native C++ PDF Reader<br /><span class="grad-text">Built to Replace Bloated Suites</span></h1>
 
-      <p class="hero-sub">
+      <p class="hero-sub" data-i18n-html="hero_sub">
         <strong>AuraPDF — Neon Edition</strong> launches in milliseconds, enforces a strict <strong>&le; 90 MB</strong> total footprint, unlocks <strong>100% free PDF editing &amp; draggable notes</strong>, supports <strong>89 languages</strong>, and integrates <strong>Gemini AI Smart Assistant</strong> — packed into a tiny <strong>16.5 MB</strong> Windows installer.
       </p>
 
@@ -675,14 +717,14 @@
           <span id="heroPrimaryText">Download AuraPDF v1.0 (Windows 64-bit — 16.5 MB)</span>
         </a>
         <a class="btn-secondary" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x86.exe">
-          <span>Windows 32-bit / x86 (14.9 MB)</span>
+          <span data-i18n="hero_dl_x86">Windows 32-bit / x86 (14.9 MB)</span>
         </a>
         <a class="btn-secondary" href="https://github.com/sefianerabehi-ai/AuraPDF" target="_blank" rel="noopener">
-          <span>View on GitHub</span>
+          <span data-i18n="hero_github">View on GitHub</span>
         </a>
       </div>
 
-      <p class="cta-meta">
+      <p class="cta-meta" data-i18n-html="hero_meta">
         Free for personal use &bull; Built-in GitHub auto-updates &bull; Verified SHA-256 &bull;
         <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0" target="_blank" rel="noopener">Release Notes</a>
       </p>
@@ -690,24 +732,24 @@
       <!-- Real Verified Stat Strip -->
       <div class="stats-grid">
         <div class="stat-card">
-          <div class="stat-val">16.5 MB</div>
-          <div class="stat-lbl">x64 Installer (~21&times; lighter)</div>
+          <div class="stat-val ltr-num">16.5 MB</div>
+          <div class="stat-lbl" data-i18n="stat_1">x64 Installer (~21&times; lighter)</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">&le; 90 MB</div>
-          <div class="stat-lbl">Strict App + Cache Cap</div>
+          <div class="stat-val ltr-num">&le; 90 MB</div>
+          <div class="stat-lbl" data-i18n="stat_2">Strict App + Cache Cap</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">89</div>
-          <div class="stat-lbl">Languages in 52.3 KB</div>
+          <div class="stat-val ltr-num">89</div>
+          <div class="stat-lbl" data-i18n="stat_3">Languages in 52.3 KB</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">7 &times; 3</div>
-          <div class="stat-lbl">Live Themes &times; Modes</div>
+          <div class="stat-val ltr-num">7 &times; 3</div>
+          <div class="stat-lbl" data-i18n="stat_4">Live Themes &times; Modes</div>
         </div>
         <div class="stat-card">
-          <div class="stat-val">100% Free</div>
-          <div class="stat-lbl">Edit, Notes &amp; Print Studio</div>
+          <div class="stat-val" data-i18n="stat_5_val">100% Free</div>
+          <div class="stat-lbl" data-i18n="stat_5">Edit, Notes &amp; Print Studio</div>
         </div>
       </div>
 
@@ -722,42 +764,42 @@
   <section id="benchmarks">
     <div class="container">
       <div class="sec-head">
-        <span class="sec-kicker">Verified Numbers &amp; Engineering Proofs</span>
-        <h2>Built Lean in Native C++. Zero Bloatware.</h2>
-        <p>Every figure below is measured directly from our production <code>v1.0</code> Windows Release builds and automated 18-test verification suite.</p>
+        <span class="sec-kicker" data-i18n="bench_kicker">Verified Numbers &amp; Engineering Proofs</span>
+        <h2 data-i18n="bench_title">Built Lean in Native C++. Zero Bloatware.</h2>
+        <p data-i18n-html="bench_sub">Every figure below is measured directly from our production <code>v1.0</code> Windows Release builds and automated 18-test verification suite.</p>
       </div>
 
       <div class="bench-grid">
         <div class="bench-card">
-          <h3>Installer Download Size (Lower is Better)</h3>
-          <p class="bench-sub">AuraPDF ships a compact LZMA2 native installer — up to 21&times; smaller than Adobe Reader.</p>
+          <h3 data-i18n="bar1_title">Installer Download Size (Lower is Better)</h3>
+          <p class="bench-sub" data-i18n="bar1_sub">AuraPDF ships a compact LZMA2 native installer — up to 21&times; smaller than Adobe Reader.</p>
           <div class="bar-row">
-            <div class="bar-meta"><span>AuraPDF v1.0 (x64 / x86)</span><span class="ok">16.5 MB / 14.9 MB</span></div>
+            <div class="bar-meta"><span data-i18n="bar_aura_inst">AuraPDF v1.0 (x64 / x86)</span><span class="ok ltr-num">16.5 MB / 14.9 MB</span></div>
             <div class="bar-track"><div class="bar-fill bar-aura" style="width: 5.5%;"></div></div>
           </div>
           <div class="bar-row">
-            <div class="bar-meta"><span>Foxit PDF Reader (typical)</span><span class="mid">~160 MB</span></div>
+            <div class="bar-meta"><span data-i18n="bar_foxit_inst">Foxit PDF Reader (typical)</span><span class="mid ltr-num">~160 MB</span></div>
             <div class="bar-track"><div class="bar-fill bar-foxit" style="width: 46%;"></div></div>
           </div>
           <div class="bar-row">
-            <div class="bar-meta"><span>Adobe Acrobat Reader (typical)</span><span class="bad">~350 MB</span></div>
+            <div class="bar-meta"><span data-i18n="bar_adobe_inst">Adobe Acrobat Reader (typical)</span><span class="bad ltr-num">~350 MB</span></div>
             <div class="bar-track"><div class="bar-fill bar-adobe" style="width: 100%;"></div></div>
           </div>
         </div>
 
         <div class="bench-card">
-          <h3>Total Disk Footprint After Installation (Lower is Better)</h3>
-          <p class="bench-sub">Static install + 89 languages + strict live cache cap stays permanently under 90 MB.</p>
+          <h3 data-i18n="bar2_title">Total Disk Footprint After Installation (Lower is Better)</h3>
+          <p class="bench-sub" data-i18n="bar2_sub">Static install + 89 languages + strict live cache cap stays permanently under 90 MB.</p>
           <div class="bar-row">
-            <div class="bar-meta"><span>AuraPDF v1.0 Static Install (x64)</span><span class="ok">48.29 MB (&le; 90 MB max)</span></div>
+            <div class="bar-meta"><span data-i18n="bar_aura_disk">AuraPDF v1.0 Static Install (x64)</span><span class="ok ltr-num">48.29 MB (&le; 90 MB max)</span></div>
             <div class="bar-track"><div class="bar-fill bar-aura" style="width: 6%;"></div></div>
           </div>
           <div class="bar-row">
-            <div class="bar-meta"><span>Foxit PDF Reader Installed (typical)</span><span class="mid">~450 MB</span></div>
+            <div class="bar-meta"><span data-i18n="bar_foxit_disk">Foxit PDF Reader Installed (typical)</span><span class="mid ltr-num">~450 MB</span></div>
             <div class="bar-track"><div class="bar-fill bar-foxit" style="width: 45%;"></div></div>
           </div>
           <div class="bar-row">
-            <div class="bar-meta"><span>Adobe Acrobat Reader Installed (typical)</span><span class="bad">~1,000+ MB</span></div>
+            <div class="bar-meta"><span data-i18n="bar_adobe_disk">Adobe Acrobat Reader Installed (typical)</span><span class="bad ltr-num">~1,000+ MB</span></div>
             <div class="bar-track"><div class="bar-fill bar-adobe" style="width: 100%;"></div></div>
           </div>
         </div>
@@ -768,48 +810,48 @@
         <table class="cmp">
           <thead>
             <tr>
-              <th>Feature / Engineering Proof</th>
-              <th class="best-col">AuraPDF v1.0 (Neon Edition)</th>
+              <th data-i18n="th_feat">Feature / Engineering Proof</th>
+              <th class="best-col" data-i18n="th_aura">AuraPDF v1.0 (Neon Edition)</th>
               <th>Adobe Acrobat Reader</th>
               <th>Foxit PDF Reader</th>
             </tr>
           </thead>
           <tbody>
             <tr>
-              <td><strong>Memory &amp; Footprint Discipline</strong></td>
-              <td class="best-col"><span class="ok">&#10003; Enforced &le; 90 MB cap</span> (live gauge + 1-click clean)</td>
-              <td><span class="bad">&#10007; Heavy RAM &amp; background services</span></td>
-              <td><span class="mid">&mdash; Moderate</span></td>
+              <td><strong data-i18n="r1_k">Memory &amp; Footprint Discipline</strong></td>
+              <td class="best-col" data-i18n-html="r1_a"><span class="ok">&#10003; Enforced &le; 90 MB cap</span> (live gauge + 1-click clean)</td>
+              <td data-i18n-html="r1_b"><span class="bad">&#10007; Heavy RAM &amp; background services</span></td>
+              <td data-i18n-html="r1_c"><span class="mid">&mdash; Moderate</span></td>
             </tr>
             <tr>
-              <td><strong>PDF Editing, Notes &amp; Tools</strong></td>
-              <td class="best-col"><span class="ok">&#10003; 100% Free</span> (Markup, Draggable Notes, Signatures, Merge/Split/Compress)</td>
-              <td><span class="bad">&#10007; Paid Subscription (Acrobat Pro)</span></td>
-              <td><span class="bad">&#10007; Paid Subscription</span></td>
+              <td><strong data-i18n="r2_k">PDF Editing, Notes &amp; Tools</strong></td>
+              <td class="best-col" data-i18n-html="r2_a"><span class="ok">&#10003; 100% Free</span> (Markup, Draggable Notes, Signatures, Merge/Split/Compress)</td>
+              <td data-i18n-html="r2_b"><span class="bad">&#10007; Paid Subscription (Acrobat Pro)</span></td>
+              <td data-i18n-html="r2_c"><span class="bad">&#10007; Paid Subscription</span></td>
             </tr>
             <tr>
-              <td><strong>AI Document Assistant</strong></td>
-              <td class="best-col"><span class="ok">&#10003; Built-in Gemini AI</span> (BYOK — $0 app subscription)</td>
-              <td><span class="bad">&#10007; Paid Add-On</span></td>
-              <td><span class="bad">&#10007; Paid Add-On</span></td>
+              <td><strong data-i18n="r3_k">AI Document Assistant</strong></td>
+              <td class="best-col" data-i18n-html="r3_a"><span class="ok">&#10003; Built-in Gemini AI</span> (BYOK — $0 app subscription)</td>
+              <td data-i18n-html="r3_b"><span class="bad">&#10007; Paid Add-On</span></td>
+              <td data-i18n-html="r3_c"><span class="bad">&#10007; Paid Add-On</span></td>
             </tr>
             <tr>
-              <td><strong>Themes &amp; Dark Mode</strong></td>
-              <td class="best-col"><span class="ok">&#10003; 7 Color Themes &times; Light / Dark / System</span> (live, zero restart)</td>
-              <td><span class="mid">&mdash; Limited</span></td>
-              <td><span class="mid">&mdash; Limited</span></td>
+              <td><strong data-i18n="r4_k">Themes &amp; Dark Mode</strong></td>
+              <td class="best-col" data-i18n-html="r4_a"><span class="ok">&#10003; 7 Color Themes &times; Light / Dark / System</span> (live, zero restart)</td>
+              <td data-i18n-html="r4_b"><span class="mid">&mdash; Limited</span></td>
+              <td data-i18n-html="r4_c"><span class="mid">&mdash; Limited</span></td>
             </tr>
             <tr>
-              <td><strong>89 Languages + Native RTL</strong></td>
-              <td class="best-col"><span class="ok">&#10003; Bundled in 52.3 KB</span> (instant switch + Arabic RTL)</td>
-              <td><span class="mid">&mdash; Large external packs</span></td>
-              <td><span class="mid">&mdash; Partial</span></td>
+              <td><strong data-i18n="r5_k">89 Languages + Native RTL</strong></td>
+              <td class="best-col" data-i18n-html="r5_a"><span class="ok">&#10003; Bundled in 52.3 KB</span> (instant switch + Arabic RTL)</td>
+              <td data-i18n-html="r5_b"><span class="mid">&mdash; Large external packs</span></td>
+              <td data-i18n-html="r5_c"><span class="mid">&mdash; Partial</span></td>
             </tr>
             <tr>
-              <td><strong>Offline Privacy &amp; Zero Telemetry</strong></td>
-              <td class="best-col"><span class="ok">&#10003; 100% Offline Local Engine</span> (no cloud uploads)</td>
-              <td><span class="bad">&#10007; Cloud prompts &amp; telemetry</span></td>
-              <td><span class="mid">&mdash; Cloud-integrated</span></td>
+              <td><strong data-i18n="r6_k">Offline Privacy &amp; Zero Telemetry</strong></td>
+              <td class="best-col" data-i18n-html="r6_a"><span class="ok">&#10003; 100% Offline Local Engine</span> (no cloud uploads)</td>
+              <td data-i18n-html="r6_b"><span class="bad">&#10007; Cloud prompts &amp; telemetry</span></td>
+              <td data-i18n-html="r6_c"><span class="mid">&mdash; Cloud-integrated</span></td>
             </tr>
           </tbody>
         </table>
@@ -818,20 +860,20 @@
       <!-- 4 Engineering Proof Cards -->
       <div class="proof-grid">
         <div class="proof-card">
-          <h4>Zero Electron / OpenSSL Bloat</h4>
-          <p>Compiled natively in C++ with PDFium vector rendering and Windows' built-in WinHTTP Schannel TLS — adding 0 MB of extra networking DLLs.</p>
+          <h4 data-i18n="p1_t">Zero Electron / OpenSSL Bloat</h4>
+          <p data-i18n="p1_d">Compiled natively in C++ with PDFium vector rendering and Windows' built-in WinHTTP Schannel TLS — adding 0 MB of extra networking DLLs.</p>
         </div>
         <div class="proof-card">
-          <h4>52.3 KB for 89 Languages</h4>
-          <p>All 89 interface translations compile into a single compact binary <code>.apkg</code> archive with instant RTL/LTR layout switching.</p>
+          <h4 data-i18n="p2_t">52.3 KB for 89 Languages</h4>
+          <p data-i18n-html="p2_d">All 89 interface translations compile into a single compact binary <code>.apkg</code> archive with instant RTL/LTR layout switching.</p>
         </div>
         <div class="proof-card">
-          <h4>Virtualized Lazy Rendering</h4>
-          <p>Only visible pages plus a 2-page buffer are rasterized in memory; far-away pages auto-evict to keep RAM silky smooth on big PDFs.</p>
+          <h4 data-i18n="p3_t">Virtualized Lazy Rendering</h4>
+          <p data-i18n="p3_d">Only visible pages plus a 2-page buffer are rasterized in memory; far-away pages auto-evict to keep RAM silky smooth on big PDFs.</p>
         </div>
         <div class="proof-card">
-          <h4>18/18 Automated Tests Verified</h4>
-          <p>Both 64-bit (GCC 15.1) and 32-bit (GCC 8.1) releases pass all 18 automated unit &amp; UI checks plus isolated crash-free startup verification.</p>
+          <h4 data-i18n="p4_t">18/18 Automated Tests Verified</h4>
+          <p data-i18n="p4_d">Both 64-bit (GCC 15.1) and 32-bit (GCC 8.1) releases pass all 18 automated unit &amp; UI checks plus isolated crash-free startup verification.</p>
         </div>
       </div>
     </div>
@@ -841,20 +883,20 @@
   <section id="showcase">
     <div class="container">
       <div class="sec-head">
-        <span class="sec-kicker">Interactive Product Tour</span>
-        <h2>Designed for Visual Clarity &amp; Speed</h2>
-        <p>Explore AuraPDF across Light Mode, Dark Mode, Print Studio, Smart Assistant, and independent live Color Themes. Click any screenshot to zoom.</p>
+        <span class="sec-kicker" data-i18n="gal_kicker">Interactive Product Tour</span>
+        <h2 data-i18n="gal_title">Designed for Visual Clarity &amp; Speed</h2>
+        <p data-i18n="gal_sub">Explore AuraPDF across Light Mode, Dark Mode, Print Studio, Smart Assistant, and independent live Color Themes. Click any screenshot to zoom.</p>
       </div>
 
       <div class="tabs" id="galleryTabs">
-        <button class="tab-btn active" data-src="assets/screenshots/smart-assistant.png" data-cap="PDF Reader with Built-In Smart Assistant (Gemini AI)">Smart Assistant AI</button>
-        <button class="tab-btn" data-src="assets/screenshots/reader-light.png" data-cap="PDF Reader — Crisp Light Mode with Continuous Scroll &amp; Footprint Gauge">Reader (Light)</button>
-        <button class="tab-btn" data-src="assets/screenshots/reader-dark.png" data-cap="PDF Reader — Eye-Comfort Dark Mode">Reader (Dark)</button>
-        <button class="tab-btn" data-src="assets/screenshots/print-studio.png" data-cap="Live-Preview Print Studio (Pages, Orientation, Paper Size, Copies &amp; Zoom)">Print Studio</button>
-        <button class="tab-btn" data-src="assets/screenshots/home-light.png" data-cap="Modern Home Hub — Neon Violet (Light) with Instant Recent Documents">Home (Light)</button>
-        <button class="tab-btn" data-src="assets/screenshots/home-dark.png" data-cap="Modern Home Hub — Neon Violet (Dark)">Home (Dark)</button>
-        <button class="tab-btn" data-src="assets/screenshots/theme-emerald.png" data-cap="Emerald Green Color Theme — Live Switching Without Restart">Emerald Theme</button>
-        <button class="tab-btn" data-src="assets/screenshots/theme-aurora.png" data-cap="Royal Aurora Color Theme — Live Switching Without Restart">Royal Aurora Theme</button>
+        <button class="tab-btn active" data-idx="0" data-src="assets/screenshots/smart-assistant.png" data-i18n="tab_0">Smart Assistant AI</button>
+        <button class="tab-btn" data-idx="1" data-src="assets/screenshots/reader-light.png" data-i18n="tab_1">Reader (Light)</button>
+        <button class="tab-btn" data-idx="2" data-src="assets/screenshots/reader-dark.png" data-i18n="tab_2">Reader (Dark)</button>
+        <button class="tab-btn" data-idx="3" data-src="assets/screenshots/print-studio.png" data-i18n="tab_3">Print Studio</button>
+        <button class="tab-btn" data-idx="4" data-src="assets/screenshots/home-light.png" data-i18n="tab_4">Home (Light)</button>
+        <button class="tab-btn" data-idx="5" data-src="assets/screenshots/home-dark.png" data-i18n="tab_5">Home (Dark)</button>
+        <button class="tab-btn" data-idx="6" data-src="assets/screenshots/theme-emerald.png" data-i18n="tab_6">Emerald Theme</button>
+        <button class="tab-btn" data-idx="7" data-src="assets/screenshots/theme-aurora.png" data-i18n="tab_7">Royal Aurora Theme</button>
       </div>
 
       <div class="glow-frame">
@@ -868,50 +910,50 @@
   <section id="features">
     <div class="container">
       <div class="sec-head">
-        <span class="sec-kicker">Everything You Need in One Lightweight App</span>
-        <h2>Complete PDF Productivity — Without Paywalls</h2>
+        <span class="sec-kicker" data-i18n="feat_kicker">Everything You Need in One Lightweight App</span>
+        <h2 data-i18n="feat_title">Complete PDF Productivity — Without Paywalls</h2>
       </div>
 
       <div class="feat-grid">
         <div class="feat-card">
           <div class="feat-icon">&#9889;</div>
-          <h3>Fluid Continuous Reading</h3>
-          <p>Launches maximized with eased continuous vertical scrolling, full keyboard navigation, multi-tab bar, and collapsible thumbnails sidebar.</p>
+          <h3 data-i18n="f1_t">Fluid Continuous Reading</h3>
+          <p data-i18n="f1_d">Launches maximized with eased continuous vertical scrolling, full keyboard navigation, multi-tab bar, and collapsible thumbnails sidebar.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon">&#128269;</div>
-          <h3>Direct Copy &amp; Multilingual Search</h3>
-          <p>Select &amp; copy text directly with <code>Ctrl+C</code> using Unicode NFKC Arabic/English normalization, plus full-document search with instant <code>Esc</code> clear.</p>
+          <h3 data-i18n="f2_t">Direct Copy &amp; Multilingual Search</h3>
+          <p data-i18n-html="f2_d">Select &amp; copy text directly with <code>Ctrl+C</code> using Unicode NFKC Arabic/English normalization, plus full-document search with instant <code>Esc</code> clear.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon">&#128221;</div>
-          <h3>Draggable Sticky Notes &amp; Markup</h3>
-          <p>Highlight, underline, freehand draw, add text boxes, signatures, forms, and freely draggable sticky notes with rich right-click menus and Undo/Redo.</p>
+          <h3 data-i18n="f3_t">Draggable Sticky Notes &amp; Markup</h3>
+          <p data-i18n="f3_d">Highlight, underline, freehand draw, add text boxes, signatures, forms, and freely draggable sticky notes with rich right-click menus and Undo/Redo.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon">&#128295;</div>
-          <h3>Offline Local PDF Toolkit</h3>
-          <p>Merge, split, compress, watermark, convert PDF to/from images, rotate/organize pages, and encrypt/decrypt PDFs 100% locally on your PC.</p>
+          <h3 data-i18n="f4_t">Offline Local PDF Toolkit</h3>
+          <p data-i18n="f4_d">Merge, split, compress, watermark, convert PDF to/from images, rotate/organize pages, and encrypt/decrypt PDFs 100% locally on your PC.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon">&#10024;</div>
-          <h3>Smart Assistant (Gemini AI)</h3>
-          <p>Explain complex topics, summarize chapters, translate text, and solve exercises right beside your document using your own Gemini API key.</p>
+          <h3 data-i18n="f5_t">Smart Assistant (Gemini AI)</h3>
+          <p data-i18n="f5_d">Explain complex topics, summarize chapters, translate text, and solve exercises right beside your document using your own Gemini API key.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon">&#127912;</div>
-          <h3>Independent Modes &amp; 7 Themes</h3>
-          <p>Mix Light, Dark, or Auto (System) mode freely with 7 vibrant color themes — applied across the entire app instantaneously without restart.</p>
+          <h3 data-i18n="f6_t">Independent Modes &amp; 7 Themes</h3>
+          <p data-i18n="f6_d">Mix Light, Dark, or Auto (System) mode freely with 7 vibrant color themes — applied across the entire app instantaneously without restart.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon">&#128424;&#65039;</div>
-          <h3>Print Studio &amp; Windows Share</h3>
-          <p>Interactive Print Studio with live page preview, native Windows Share sheet, <code>Ctrl+V</code> file sharing for WhatsApp/Telegram, and <code>.pdf</code> default registration.</p>
+          <h3 data-i18n="f7_t">Print Studio &amp; Windows Share</h3>
+          <p data-i18n-html="f7_d">Interactive Print Studio with live page preview, native Windows Share sheet, <code>Ctrl+V</code> file sharing for WhatsApp/Telegram, and <code>.pdf</code> default registration.</p>
         </div>
         <div class="feat-card">
           <div class="feat-icon">&#128260;</div>
-          <h3>Built-In Auto-Updater</h3>
-          <p>Non-blocking startup checks against GitHub Releases notify you of future versions with release notes, live download progress, and clean in-place upgrades.</p>
+          <h3 data-i18n="f8_t">Built-In Auto-Updater</h3>
+          <p data-i18n="f8_d">Non-blocking startup checks against GitHub Releases notify you of future versions with release notes, live download progress, and clean in-place upgrades.</p>
         </div>
       </div>
     </div>
@@ -921,44 +963,46 @@
   <section id="download">
     <div class="container">
       <div class="sec-head">
-        <span class="sec-kicker">Official Direct Downloads</span>
-        <h2>Download AuraPDF v1.0 for Windows</h2>
-        <p>Choose your Windows architecture below. Both installers include all 89 languages, Print Studio, offline PDF tools, and built-in auto-updates.</p>
+        <span class="sec-kicker" data-i18n="dl_kicker">Official Direct Downloads</span>
+        <h2 data-i18n="dl_title">Download AuraPDF v1.0 for Windows</h2>
+        <p data-i18n="dl_sub">Choose your Windows architecture below. Both installers include all 89 languages, Print Studio, offline PDF tools, and built-in auto-updates.</p>
       </div>
 
       <div class="dl-grid">
         <div class="dl-card recommended">
           <div class="dl-top">
-            <h3>Windows 64-bit (x64)</h3>
-            <span class="tag-rec">Recommended</span>
+            <h3 data-i18n="dl_x64_t">Windows 64-bit (x64)</h3>
+            <span class="tag-rec" data-i18n="dl_rec">Recommended</span>
           </div>
-          <p style="color: var(--muted); font-size: 0.92rem;">Best for all modern Windows 10 &amp; Windows 11 64-bit PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.29 MB installed).</p>
+          <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_x64_d">Best for all modern Windows 10 &amp; Windows 11 64-bit PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.29 MB installed).</p>
           <a class="btn-primary" style="justify-content:center;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x64.exe">
-            &#11015;&#65039; Download AuraPDF_Setup_1.0_x64.exe (16.53 MB)
+            <span>&#11015;&#65039;</span>
+            <span data-i18n="dl_x64_btn">Download AuraPDF_Setup_1.0_x64.exe (16.53 MB)</span>
           </a>
           <div class="hash-box">
             <code title="SHA-256">SHA-256: 47A29FE60F58FC5BAAB2A43309D8DF07934C7778C339029429A1F5A1FA562B78</code>
-            <button class="copy-btn" onclick="copyHash(this, '47A29FE60F58FC5BAAB2A43309D8DF07934C7778C339029429A1F5A1FA562B78')">Copy</button>
+            <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, '47A29FE60F58FC5BAAB2A43309D8DF07934C7778C339029429A1F5A1FA562B78')">Copy</button>
           </div>
         </div>
 
         <div class="dl-card">
           <div class="dl-top">
-            <h3>Windows 32-bit (x86)</h3>
-            <span class="tag-leg">Legacy 32-bit</span>
+            <h3 data-i18n="dl_x86_t">Windows 32-bit (x86)</h3>
+            <span class="tag-leg" data-i18n="dl_leg">Legacy 32-bit</span>
           </div>
-          <p style="color: var(--muted); font-size: 0.92rem;">Native 32-bit PE32 build for older 32-bit Windows machines (also runs on 64-bit Windows). Identical feature set (14.96 MB installer, 43.84 MB installed).</p>
+          <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_x86_d">Native 32-bit PE32 build for older 32-bit Windows machines (also runs on 64-bit Windows). Identical feature set (14.96 MB installer, 43.84 MB installed).</p>
           <a class="btn-secondary" style="justify-content:center;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x86.exe">
-            &#11015;&#65039; Download AuraPDF_Setup_1.0_x86.exe (14.96 MB)
+            <span>&#11015;&#65039;</span>
+            <span data-i18n="dl_x86_btn">Download AuraPDF_Setup_1.0_x86.exe (14.96 MB)</span>
           </a>
           <div class="hash-box">
             <code title="SHA-256">SHA-256: ADC42CC1E13376A395A80D461B3B5A2CF31B0E8E52A39A84D74621EADBFA4B9A</code>
-            <button class="copy-btn" onclick="copyHash(this, 'ADC42CC1E13376A395A80D461B3B5A2CF31B0E8E52A39A84D74621EADBFA4B9A')">Copy</button>
+            <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, 'ADC42CC1E13376A395A80D461B3B5A2CF31B0E8E52A39A84D74621EADBFA4B9A')">Copy</button>
           </div>
         </div>
       </div>
 
-      <div class="trust-note">
+      <div class="trust-note" data-i18n-html="trust_note">
         <strong>Windows SmartScreen Notice:</strong> Because AuraPDF v1.0 is a newly released independent freeware binary without a paid EV code-signing certificate, Windows SmartScreen may show an initial <em>"Windows protected your PC"</em> prompt. Simply click <strong>More info &rarr; Run anyway</strong>, and feel free to verify the installer's SHA-256 checksum above with <code>certutil -hashfile AuraPDF_Setup_1.0_x64.exe SHA256</code>.
       </div>
     </div>
@@ -967,14 +1011,14 @@
   <footer>
     <div class="container">
       <div class="foot-links">
-        <a href="https://github.com/sefianerabehi-ai/AuraPDF" target="_blank" rel="noopener">GitHub Repository</a>
-        <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/latest" target="_blank" rel="noopener">Latest Release</a>
-        <a href="https://github.com/sefianerabehi-ai/AuraPDF/blob/main/CHANGELOG.md" target="_blank" rel="noopener">Changelog</a>
-        <a href="https://github.com/sefianerabehi-ai/AuraPDF/blob/main/LICENSE" target="_blank" rel="noopener">License</a>
-        <a href="https://github.com/sefianerabehi-ai/AuraPDF/issues" target="_blank" rel="noopener">Report a Bug / Request Feature</a>
+        <a href="https://github.com/sefianerabehi-ai/AuraPDF" target="_blank" rel="noopener" data-i18n="foot_repo">GitHub Repository</a>
+        <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/latest" target="_blank" rel="noopener" data-i18n="foot_rel">Latest Release</a>
+        <a href="https://github.com/sefianerabehi-ai/AuraPDF/blob/main/CHANGELOG.md" target="_blank" rel="noopener" data-i18n="foot_chg">Changelog</a>
+        <a href="https://github.com/sefianerabehi-ai/AuraPDF/blob/main/LICENSE" target="_blank" rel="noopener" data-i18n="foot_lic">License</a>
+        <a href="https://github.com/sefianerabehi-ai/AuraPDF/issues" target="_blank" rel="noopener" data-i18n="foot_iss">Report a Bug / Request Feature</a>
         <a href="mailto:rabehisefiane@gmail.com">rabehisefiane@gmail.com</a>
       </div>
-      <p>Designed &amp; Developed by <strong>Sefiane Rabehi</strong> &bull; &copy; 2026 AuraPDF. All rights reserved.</p>
+      <p data-i18n-html="foot_copy">Designed &amp; Developed by <strong>Sefiane Rabehi</strong> &bull; &copy; 2026 AuraPDF. All rights reserved.</p>
     </div>
   </footer>
 
@@ -984,6 +1028,447 @@
   </div>
 
   <script>
+    const TRANSLATIONS = {
+      en: {
+        dir: 'ltr',
+        pageTitle: 'AuraPDF — Neon Edition | Blazing-Fast Native C++ PDF Reader & Editor for Windows',
+        nav_why: 'Why AuraPDF',
+        nav_proof: 'Proof & Stats',
+        nav_shots: 'Screenshots',
+        nav_features: 'Features',
+        nav_download: 'Download',
+        nav_cta: 'Download Free',
+        hero_badge: 'v1.0 Official Release • Windows 10 & 11 (64-bit & 32-bit) • Freeware',
+        hero_title: 'The Ultra-Fast Native C++ PDF Reader<br /><span class="grad-text">Built to Replace Bloated Suites</span>',
+        hero_sub: '<strong>AuraPDF — Neon Edition</strong> launches in milliseconds, enforces a strict <strong>&le; 90 MB</strong> total footprint, unlocks <strong>100% free PDF editing &amp; draggable notes</strong>, supports <strong>89 languages</strong>, and integrates <strong>Gemini AI Smart Assistant</strong> — packed into a tiny <strong>16.5 MB</strong> Windows installer.',
+        hero_dl_x64: 'Download AuraPDF v1.0 (Windows 64-bit — 16.5 MB)',
+        hero_dl_x86_primary: 'Download AuraPDF v1.0 (Windows 32-bit — 14.9 MB)',
+        hero_dl_x86: 'Windows 32-bit / x86 (14.9 MB)',
+        hero_github: 'View on GitHub',
+        hero_meta: 'Free for personal use &bull; Built-in GitHub auto-updates &bull; Verified SHA-256 &bull; <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0" target="_blank" rel="noopener">Release Notes</a>',
+        stat_1: 'x64 Installer (~21× lighter)',
+        stat_2: 'Strict App + Cache Cap',
+        stat_3: 'Languages in 52.3 KB',
+        stat_4: 'Live Themes × Modes',
+        stat_5_val: '100% Free',
+        stat_5: 'Edit, Notes & Print Studio',
+        bench_kicker: 'Verified Numbers & Engineering Proofs',
+        bench_title: 'Built Lean in Native C++. Zero Bloatware.',
+        bench_sub: 'Every figure below is measured directly from our production <code>v1.0</code> Windows Release builds and automated 18-test verification suite.',
+        bar1_title: 'Installer Download Size (Lower is Better)',
+        bar1_sub: 'AuraPDF ships a compact LZMA2 native installer — up to 21× smaller than Adobe Reader.',
+        bar_aura_inst: 'AuraPDF v1.0 (x64 / x86)',
+        bar_foxit_inst: 'Foxit PDF Reader (typical)',
+        bar_adobe_inst: 'Adobe Acrobat Reader (typical)',
+        bar2_title: 'Total Disk Footprint After Installation (Lower is Better)',
+        bar2_sub: 'Static install + 89 languages + strict live cache cap stays permanently under 90 MB.',
+        bar_aura_disk: 'AuraPDF v1.0 Static Install (x64)',
+        bar_foxit_disk: 'Foxit PDF Reader Installed (typical)',
+        bar_adobe_disk: 'Adobe Acrobat Reader Installed (typical)',
+        th_feat: 'Feature / Engineering Proof',
+        th_aura: 'AuraPDF v1.0 (Neon Edition)',
+        r1_k: 'Memory & Footprint Discipline',
+        r1_a: '<span class="ok">&#10003; Enforced &le; 90 MB cap</span> (live gauge + 1-click clean)',
+        r1_b: '<span class="bad">&#10007; Heavy RAM &amp; background services</span>',
+        r1_c: '<span class="mid">&mdash; Moderate</span>',
+        r2_k: 'PDF Editing, Notes & Tools',
+        r2_a: '<span class="ok">&#10003; 100% Free</span> (Markup, Draggable Notes, Signatures, Merge/Split/Compress)',
+        r2_b: '<span class="bad">&#10007; Paid Subscription (Acrobat Pro)</span>',
+        r2_c: '<span class="bad">&#10007; Paid Subscription</span>',
+        r3_k: 'AI Document Assistant',
+        r3_a: '<span class="ok">&#10003; Built-in Gemini AI</span> (BYOK — $0 app subscription)',
+        r3_b: '<span class="bad">&#10007; Paid Add-On</span>',
+        r3_c: '<span class="bad">&#10007; Paid Add-On</span>',
+        r4_k: 'Themes & Dark Mode',
+        r4_a: '<span class="ok">&#10003; 7 Color Themes &times; Light / Dark / System</span> (live, zero restart)',
+        r4_b: '<span class="mid">&mdash; Limited</span>',
+        r4_c: '<span class="mid">&mdash; Limited</span>',
+        r5_k: '89 Languages + Native RTL',
+        r5_a: '<span class="ok">&#10003; Bundled in 52.3 KB</span> (instant switch + Arabic RTL)',
+        r5_b: '<span class="mid">&mdash; Large external packs</span>',
+        r5_c: '<span class="mid">&mdash; Partial</span>',
+        r6_k: 'Offline Privacy & Zero Telemetry',
+        r6_a: '<span class="ok">&#10003; 100% Offline Local Engine</span> (no cloud uploads)',
+        r6_b: '<span class="bad">&#10007; Cloud prompts &amp; telemetry</span>',
+        r6_c: '<span class="mid">&mdash; Cloud-integrated</span>',
+        p1_t: 'Zero Electron / OpenSSL Bloat',
+        p1_d: "Compiled natively in C++ with PDFium vector rendering and Windows' built-in WinHTTP Schannel TLS — adding 0 MB of extra networking DLLs.",
+        p2_t: '52.3 KB for 89 Languages',
+        p2_d: 'All 89 interface translations compile into a single compact binary <code>.apkg</code> archive with instant RTL/LTR layout switching.',
+        p3_t: 'Virtualized Lazy Rendering',
+        p3_d: 'Only visible pages plus a 2-page buffer are rasterized in memory; far-away pages auto-evict to keep RAM silky smooth on big PDFs.',
+        p4_t: '18/18 Automated Tests Verified',
+        p4_d: 'Both 64-bit (GCC 15.1) and 32-bit (GCC 8.1) releases pass all 18 automated unit & UI checks plus isolated crash-free startup verification.',
+        gal_kicker: 'Interactive Product Tour',
+        gal_title: 'Designed for Visual Clarity & Speed',
+        gal_sub: 'Explore AuraPDF across Light Mode, Dark Mode, Print Studio, Smart Assistant, and independent live Color Themes. Click any screenshot to zoom.',
+        tab_0: 'Smart Assistant AI',
+        tab_1: 'Reader (Light)',
+        tab_2: 'Reader (Dark)',
+        tab_3: 'Print Studio',
+        tab_4: 'Home (Light)',
+        tab_5: 'Home (Dark)',
+        tab_6: 'Emerald Theme',
+        tab_7: 'Royal Aurora Theme',
+        captions: [
+          'PDF Reader with Built-In Smart Assistant (Gemini AI)',
+          'PDF Reader — Crisp Light Mode with Continuous Scroll & Footprint Gauge',
+          'PDF Reader — Eye-Comfort Dark Mode',
+          'Live-Preview Print Studio (Pages, Orientation, Paper Size, Copies & Zoom)',
+          'Modern Home Hub — Neon Violet (Light) with Instant Recent Documents',
+          'Modern Home Hub — Neon Violet (Dark)',
+          'Emerald Green Color Theme — Live Switching Without Restart',
+          'Royal Aurora Color Theme — Live Switching Without Restart'
+        ],
+        feat_kicker: 'Everything You Need in One Lightweight App',
+        feat_title: 'Complete PDF Productivity — Without Paywalls',
+        f1_t: 'Fluid Continuous Reading',
+        f1_d: 'Launches maximized with eased continuous vertical scrolling, full keyboard navigation, multi-tab bar, and collapsible thumbnails sidebar.',
+        f2_t: 'Direct Copy & Multilingual Search',
+        f2_d: 'Select &amp; copy text directly with <code>Ctrl+C</code> using Unicode NFKC Arabic/English normalization, plus full-document search with instant <code>Esc</code> clear.',
+        f3_t: 'Draggable Sticky Notes & Markup',
+        f3_d: 'Highlight, underline, freehand draw, add text boxes, signatures, forms, and freely draggable sticky notes with rich right-click menus and Undo/Redo.',
+        f4_t: 'Offline Local PDF Toolkit',
+        f4_d: 'Merge, split, compress, watermark, convert PDF to/from images, rotate/organize pages, and encrypt/decrypt PDFs 100% locally on your PC.',
+        f5_t: 'Smart Assistant (Gemini AI)',
+        f5_d: 'Explain complex topics, summarize chapters, translate text, and solve exercises right beside your document using your own Gemini API key.',
+        f6_t: 'Independent Modes & 7 Themes',
+        f6_d: 'Mix Light, Dark, or Auto (System) mode freely with 7 vibrant color themes — applied across the entire app instantaneously without restart.',
+        f7_t: 'Print Studio & Windows Share',
+        f7_d: 'Interactive Print Studio with live page preview, native Windows Share sheet, <code>Ctrl+V</code> file sharing for WhatsApp/Telegram, and <code>.pdf</code> default registration.',
+        f8_t: 'Built-In Auto-Updater',
+        f8_d: 'Non-blocking startup checks against GitHub Releases notify you of future versions with release notes, live download progress, and clean in-place upgrades.',
+        dl_kicker: 'Official Direct Downloads',
+        dl_title: 'Download AuraPDF v1.0 for Windows',
+        dl_sub: 'Choose your Windows architecture below. Both installers include all 89 languages, Print Studio, offline PDF tools, and built-in auto-updates.',
+        dl_x64_t: 'Windows 64-bit (x64)',
+        dl_rec: 'Recommended',
+        dl_x64_d: 'Best for all modern Windows 10 & Windows 11 64-bit PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.29 MB installed).',
+        dl_x64_btn: 'Download AuraPDF_Setup_1.0_x64.exe (16.53 MB)',
+        dl_x86_t: 'Windows 32-bit (x86)',
+        dl_leg: 'Legacy 32-bit',
+        dl_x86_d: 'Native 32-bit PE32 build for older 32-bit Windows machines (also runs on 64-bit Windows). Identical feature set (14.96 MB installer, 43.84 MB installed).',
+        dl_x86_btn: 'Download AuraPDF_Setup_1.0_x86.exe (14.96 MB)',
+        copy_btn: 'Copy',
+        copied_btn: 'Copied!',
+        trust_note: '<strong>Windows SmartScreen Notice:</strong> Because AuraPDF v1.0 is a newly released independent freeware binary without a paid EV code-signing certificate, Windows SmartScreen may show an initial <em>"Windows protected your PC"</em> prompt. Simply click <strong>More info &rarr; Run anyway</strong>, and feel free to verify the installer\'s SHA-256 checksum above with <code>certutil -hashfile AuraPDF_Setup_1.0_x64.exe SHA256</code>.',
+        foot_repo: 'GitHub Repository',
+        foot_rel: 'Latest Release',
+        foot_chg: 'Changelog',
+        foot_lic: 'License',
+        foot_iss: 'Report a Bug / Request Feature',
+        foot_copy: 'Designed &amp; Developed by <strong>Sefiane Rabehi</strong> &bull; &copy; 2026 AuraPDF. All rights reserved.'
+      },
+      ar: {
+        dir: 'rtl',
+        pageTitle: 'AuraPDF — إصدار النيون | أسرع قارئ ومحرر PDF مكتبي بلغة C++ لنظام ويندوز',
+        nav_why: 'لماذا AuraPDF',
+        nav_proof: 'البراهين والإحصائيات',
+        nav_shots: 'لقطات الشاشة',
+        nav_features: 'المميزات',
+        nav_download: 'التحميل',
+        nav_cta: 'تحميل مجاني',
+        hero_badge: 'الإصدار الرسمي v1.0 • ويندوز 10 و 11 (64-بت و 32-بت) • مجاني بالكامل',
+        hero_title: 'قارئ ومحرر PDF فائق السرعة بلغة C++<br /><span class="grad-text">صُمّم ليُغنيك عن البرامج الثقيلة والمدفوعة</span>',
+        hero_sub: 'يُقلع <strong>AuraPDF — Neon Edition</strong> في أجزاء من الثانية، ويلتزم بسقف مساحة صارم <strong>&le; 90 MB</strong>، ويمنحك <strong>تعديل PDF وملاحظات لاصقة مجانية 100%</strong>، ويدعم <strong>89 لغة</strong> مع <strong>مساعد ذكي (Gemini AI)</strong> — داخل مثبّت خفيف للغاية بحجم <strong>16.5 MB</strong> فقط.',
+        hero_dl_x64: 'تحميل AuraPDF v1.0 (ويندوز 64-بت — 16.5 MB)',
+        hero_dl_x86_primary: 'تحميل AuraPDF v1.0 (ويندوز 32-بت — 14.9 MB)',
+        hero_dl_x86: 'نسخة ويندوز 32-بت / x86 (14.9 MB)',
+        hero_github: 'عرض على GitHub',
+        hero_meta: 'مجاني للاستخدام الشخصي &bull; تحديثات تلقائية مدمجة عبر GitHub &bull; بصمات SHA-256 موثّقة &bull; <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0" target="_blank" rel="noopener">ملاحظات الإصدار</a>',
+        stat_1: 'مثبّت 64-بت (أخف بـ 21×)',
+        stat_2: 'سقف صارم للتطبيق + الكاش',
+        stat_3: 'لغة مدمجة في 52.3 KB',
+        stat_4: 'سمات حيّة × أوضاع عرض',
+        stat_5_val: 'مجاني 100%',
+        stat_5: 'تعديل وملاحظات وطباعة',
+        bench_kicker: 'أرقام حقيقية وبراهين هندسية موثّقة',
+        bench_title: 'بنية C++ أصلية خفيفة للغاية. صفر ثقل أو خدمات خفية.',
+        bench_sub: 'جميع الأرقام أدناه مقاسة مباشرةً من حزم الإطلاق النهائية <code>v1.0</code> ونتائج 18 اختباراً آلياً على ويندوز.',
+        bar1_title: 'حجم ملف المثبّت للتحميل (الأقل أفضل)',
+        bar1_sub: 'يأتي AuraPDF بمثبّت مضغوط بـ LZMA2 — أصغر بما يصل إلى 21 مرة من Adobe Reader.',
+        bar_aura_inst: 'AuraPDF v1.0 (64-بت / 32-بت)',
+        bar_foxit_inst: 'Foxit PDF Reader (المعتاد)',
+        bar_adobe_inst: 'Adobe Acrobat Reader (المعتاد)',
+        bar2_title: 'المساحة الكلية على القرص بعد التثبيت (الأقل أفضل)',
+        bar2_sub: 'التثبيت الثابت + الـ 89 لغة + سقف الكاش الصارم يبقى دائماً أقل من 90 ميجابايت.',
+        bar_aura_disk: 'تثبيت AuraPDF v1.0 الثابت (64-بت)',
+        bar_foxit_disk: 'تثبيت Foxit PDF Reader (المعتاد)',
+        bar_adobe_disk: 'تثبيت Adobe Acrobat Reader (المعتاد)',
+        th_feat: 'الميزة / البرهان الهندسي',
+        th_aura: 'AuraPDF v1.0 (إصدار النيون)',
+        r1_k: 'الانضباط في الذاكرة والمساحة',
+        r1_a: '<span class="ok">&#10003; سقف مضمون &le; 90 MB</span> (مؤشر حي + تنظيف بنقرة)',
+        r1_b: '<span class="bad">&#10007; استهلاك ثقيل للذاكرة وخدمات خلفية</span>',
+        r1_c: '<span class="mid">&mdash; متوسط</span>',
+        r2_k: 'تعديل PDF والملاحظات والأدوات',
+        r2_a: '<span class="ok">&#10003; مجاني 100%</span> (تمييز، ملاحظات بالسحب، توقيع، دمج/تقسيم/ضغط)',
+        r2_b: '<span class="bad">&#10007; اشتراك مدفوع (Acrobat Pro)</span>',
+        r2_c: '<span class="bad">&#10007; اشتراك مدفوع</span>',
+        r3_k: 'مساعد الذكاء الاصطناعي للمستندات',
+        r3_a: '<span class="ok">&#10003; Gemini AI مدمج</span> (بمفتاحك الخاص — 0$ اشتراك للبرنامج)',
+        r3_b: '<span class="bad">&#10007; إضافة مدفوعة</span>',
+        r3_c: '<span class="bad">&#10007; إضافة مدفوعة</span>',
+        r4_k: 'السمات والوضع الداكن',
+        r4_a: '<span class="ok">&#10003; 7 سمات لونية × فاتح / داكن / تلقائي</span> (فوري دون إعادة تشغيل)',
+        r4_b: '<span class="mid">&mdash; محدود</span>',
+        r4_c: '<span class="mid">&mdash; محدود</span>',
+        r5_k: '89 لغة + دعم عربي RTL أصلي',
+        r5_a: '<span class="ok">&#10003; مدمجة في 52.3 KB</span> (تبديل فوري وواجهة عربية كاملة)',
+        r5_b: '<span class="mid">&mdash; حزم خارجية ضخمة</span>',
+        r5_c: '<span class="mid">&mdash; جزئي</span>',
+        r6_k: 'الخصوصية والعمل بدون إنترنت',
+        r6_a: '<span class="ok">&#10003; محرك محلي 100% بدون إنترنت</span> (لا رفع لملفاتك)',
+        r6_b: '<span class="bad">&#10007; نوافذ سحابية وتتبع مستمر</span>',
+        r6_c: '<span class="mid">&mdash; مرتبط بالسحابة</span>',
+        p1_t: 'صفر ثقل Electron أو OpenSSL',
+        p1_d: 'مُترجم أصلياً بلغة C++ مع محرك PDFium وطبقة WinHTTP / Schannel المدمجة في ويندوز — بإضافة 0 MB من مكتبات الشبكة الخارجية.',
+        p2_t: '52.3 KB فقط لـ 89 لغة كاملة',
+        p2_d: 'تُجمع ترجمات الـ 89 لغة في ملف ثنائي مضغوط واحد <code>.apkg</code> مع قلب فوري للاتجاه RTL/LTR دون إعادة تشغيل.',
+        p3_t: 'عرض افتراضي كسول للصفحات',
+        p3_d: 'يتم رسم الصفحات الظاهرة فقط مع صفحتين احتياطيتين وتفريغ البعيد تلقائياً للحفاظ على سلاسة الرام حتى مع الكتب الضخمة.',
+        p4_t: 'اجتياز 18/18 اختباراً آلياً',
+        p4_d: 'اجتازت نسختا 64-بت (GCC 15.1) و 32-بت (GCC 8.1) جميع الاختبارات الآلية الـ 18 واختبارات الإقلاع المعزول دون أي انهيار.',
+        gal_kicker: 'جولة تفاعلية داخل البرنامج',
+        gal_title: 'تصميم يجمع بين الفخامة والوضوح والسرعة',
+        gal_sub: 'استكشف AuraPDF في الوضع الفاتح والداكن واستوديو الطباعة والمساعد الذكي والسمات اللونية المتنوعة. انقر على أي لقطة لتكبيرها.',
+        tab_0: 'المساعد الذكي AI',
+        tab_1: 'القارئ (فاتح)',
+        tab_2: 'القارئ (داكن)',
+        tab_3: 'استوديو الطباعة',
+        tab_4: 'الرئيسية (فاتح)',
+        tab_5: 'الرئيسية (داكن)',
+        tab_6: 'سمة الزمرد',
+        tab_7: 'سمة أورورا الملكي',
+        captions: [
+          'قارئ PDF مع لوحة المساعد الذكي المدمجة (Gemini AI)',
+          'قارئ PDF — الوضع الفاتح النقي مع التمرير المستمر ومؤشر استهلاك الذاكرة',
+          'قارئ PDF — الوضع الداكن المريح للعين أثناء القراءة الطويلة',
+          'استوديو الطباعة مع المعاينة الحية (النطاق، الاتجاه، حجم الورق، النسخ والتكبير)',
+          'الشاشة الرئيسية العصرية — نيون بنفسجي (فاتح) مع فتح مباشر للمستندات الأخيرة',
+          'الشاشة الرئيسية العصرية — نيون بنفسجي (داكن)',
+          'سمة أخضر الزمرد — تبديل فوري للألوان بدون إعادة تشغيل',
+          'سمة أورورا الملكي — تبديل فوري للألوان بدون إعادة تشغيل'
+        ],
+        feat_kicker: 'كل ما تحتاجه في برنامج واحد خفيف',
+        feat_title: 'إنتاجية PDF متكاملة — بدون قيود أو اشتراكات',
+        f1_t: 'قراءة مستمرة فائقة السلاسة',
+        f1_d: 'يفتح بملء الشاشة مع تمرير عمودي مستمر ناعم، وتنقل كامل بلوحة المفاتيح، وشريط ألسنة عصري، وشريط مصغرات قابل للطي.',
+        f2_t: 'نسخ مباشر وبحث عربي/إنجليزي دقيق',
+        f2_d: 'حدّد النص وانسخه مباشرة بـ <code>Ctrl+C</code> مع تطبيع Unicode NFKC للنصوص العربية والإنجليزية، وبحث شامل يُزال فوراً بـ <code>Esc</code>.',
+        f3_t: 'ملاحظات قابلة للسحب وأدوات تحرير',
+        f3_d: 'تمييز وتسطير ورسم حر ومربعات نص وتوقيع يدوي ونماذج وملاحظات لاصقة تتحرك بحرية مع قائمة زر أيمن غنية وتراجع/إعادة.',
+        f4_t: 'أدوات معالجة PDF محلية بدون إنترنت',
+        f4_d: 'دمج، تقسيم، ضغط، علامة مائية، تحويل PDF إلى صور والعكس، تدوير وتنظيم الصفحات، وحماية بكلمة مرور محلياً 100% على جهازك.',
+        f5_t: 'المساعد الذكي (Gemini AI)',
+        f5_d: 'اشرح المفاهيم المعقدة ولخّص الفصول وترجم النصوص وحلّ التمارين مباشرةً بجانب مستندك باستخدام مفتاح Gemini API الخاص بك.',
+        f6_t: 'أوضاع عرض مستقلة و 7 سمات لونية',
+        f6_d: 'امزج بحرية بين الوضع الفاتح أو الداكن أو التلقائي (حسب النظام) مع 7 سمات لونية زاهية تُطبّق فورياً على كامل البرنامج.',
+        f7_t: 'استوديو الطباعة ومشاركة ويندوز',
+        f7_d: 'معاينة طباعة حيّة احترافية، نافذة مشاركة ويندوز الأصلية، نسخ الملف للّصق المباشر بـ <code>Ctrl+V</code> في واتساب وتيليجرام، وتسجيل كقارئ <code>.pdf</code> افتراضي.',
+        f8_t: 'تحديثات تلقائية مدمجة',
+        f8_d: 'فحص غير معطّل في الخلفية عبر GitHub Releases يُعلمك بالإصدارات الجديدة مع ملاحظات التحديث وشريط تنزيل حي وترقية سلسة.',
+        dl_kicker: 'روابط التحميل الرسمية المباشرة',
+        dl_title: 'حمّل AuraPDF v1.0 لنظام ويندوز',
+        dl_sub: 'اختر النسخة المناسبة لمعمارية جهازك أدناه. كلتا النسختين تضمان الـ 89 لغة واستوديو الطباعة وأدوات PDF المحلية والتحديث التلقائي.',
+        dl_x64_t: 'ويندوز 64-بت (x64)',
+        dl_rec: 'موصى به',
+        dl_x64_d: 'الأفضل لجميع أجهزة ويندوز 10 وويندوز 11 الحديثة (64-بت). بناء أصلي بـ Qt 6 + GCC 15.1 + PDFium x64 (مثبّت 16.53 MB، وبعد التثبيت 48.29 MB).',
+        dl_x64_btn: 'تحميل AuraPDF_Setup_1.0_x64.exe (16.53 MB)',
+        dl_x86_t: 'ويندوز 32-بت (x86)',
+        dl_leg: 'لأجهزة 32-بت',
+        dl_x86_d: 'بناء 32-بت أصلي (PE32) للأجهزة القديمة بنظام 32-بت (ويعمل أيضاً على 64-بت) بنفس المميزات الكاملة (مثبّت 14.96 MB، وبعد التثبيت 43.84 MB).',
+        dl_x86_btn: 'تحميل AuraPDF_Setup_1.0_x86.exe (14.96 MB)',
+        copy_btn: 'نسخ',
+        copied_btn: 'تم النسخ!',
+        trust_note: '<strong>ملاحظة حول Windows SmartScreen:</strong> نظراً لأن AuraPDF v1.0 إصدار مستقل مجاني جديد غير موقّع بشهادة EV مدفوعة، قد يُظهر ويندوز تنبيهاً أولياً بعنوان <em>"Windows protected your PC"</em>. اضغط ببساطة على <strong>More info &larr; Run anyway</strong>، ويمكنك التحقق من سلامة الملف عبر بصمة SHA-256 أعلاه بالأمر <code>certutil -hashfile AuraPDF_Setup_1.0_x64.exe SHA256</code>.',
+        foot_repo: 'مستودع GitHub',
+        foot_rel: 'أحدث إصدار',
+        foot_chg: 'سجل التغييرات',
+        foot_lic: 'الترخيص',
+        foot_iss: 'الإبلاغ عن خطأ / اقتراح ميزة',
+        foot_copy: 'تصميم وتطوير <strong>Sefiane Rabehi</strong> &bull; &copy; 2026 AuraPDF — جميع الحقوق محفوظة.'
+      },
+      fr: {
+        dir: 'ltr',
+        pageTitle: 'AuraPDF — Édition Néon | Lecteur & Éditeur PDF C++ Ultra-Rapide pour Windows',
+        nav_why: 'Pourquoi AuraPDF',
+        nav_proof: 'Preuves & Stats',
+        nav_shots: 'Captures',
+        nav_features: 'Fonctionnalités',
+        nav_download: 'Télécharger',
+        nav_cta: 'Télécharger',
+        hero_badge: 'Version Officielle v1.0 • Windows 10 & 11 (64-bit & 32-bit) • Gratuit',
+        hero_title: 'Le lecteur PDF natif en C++ ultra-rapide<br /><span class="grad-text">Conçu pour remplacer les suites lourdes</span>',
+        hero_sub: '<strong>AuraPDF — Édition Néon</strong> démarre en quelques millisecondes, garantit une empreinte stricte <strong>&le; 90 Mo</strong>, offre <strong>l\'édition PDF et des notes déplaçables 100 % gratuites</strong>, prend en charge <strong>89 langues</strong> et intègre <strong>Smart Assistant (Gemini AI)</strong> — dans un installateur léger de <strong>16,5 Mo</strong>.',
+        hero_dl_x64: 'Télécharger AuraPDF v1.0 (Windows 64-bit — 16,5 Mo)',
+        hero_dl_x86_primary: 'Télécharger AuraPDF v1.0 (Windows 32-bit — 14,9 Mo)',
+        hero_dl_x86: 'Windows 32-bit / x86 (14,9 Mo)',
+        hero_github: 'Voir sur GitHub',
+        hero_meta: 'Gratuit pour usage personnel &bull; Mises à jour automatiques GitHub &bull; SHA-256 vérifié &bull; <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0" target="_blank" rel="noopener">Notes de version</a>',
+        stat_1: 'Installateur x64 (~21× plus léger)',
+        stat_2: 'Plafond strict App + Cache',
+        stat_3: 'Langues en 52,3 Ko',
+        stat_4: 'Thèmes en direct × Modes',
+        stat_5_val: '100 % Gratuit',
+        stat_5: 'Édition, Notes & Impression',
+        bench_kicker: 'Chiffres vérifiés & preuves d\'ingénierie',
+        bench_title: 'Conçu en C++ natif. Zéro logiciel superflu.',
+        bench_sub: 'Chaque mesure ci-dessous provient directement de nos builds Windows Release <code>v1.0</code> et de notre suite automatisée de 18 tests.',
+        bar1_title: 'Taille de l\'installateur (plus petit = mieux)',
+        bar1_sub: 'AuraPDF utilise un installateur natif LZMA2 — jusqu\'à 21× plus léger qu\'Adobe Reader.',
+        bar_aura_inst: 'AuraPDF v1.0 (x64 / x86)',
+        bar_foxit_inst: 'Foxit PDF Reader (typique)',
+        bar_adobe_inst: 'Adobe Acrobat Reader (typique)',
+        bar2_title: 'Espace disque total après installation (plus petit = mieux)',
+        bar2_sub: 'Installation statique + 89 langues + plafond de cache reste toujours sous 90 Mo.',
+        bar_aura_disk: 'Installation statique AuraPDF v1.0 (x64)',
+        bar_foxit_disk: 'Foxit PDF Reader installé (typique)',
+        bar_adobe_disk: 'Adobe Acrobat Reader installé (typique)',
+        th_feat: 'Fonctionnalité / Preuve technique',
+        th_aura: 'AuraPDF v1.0 (Édition Néon)',
+        r1_k: 'Maîtrise mémoire & disque',
+        r1_a: '<span class="ok">&#10003; Plafond garanti &le; 90 Mo</span> (jauge en direct + nettoyage en 1 clic)',
+        r1_b: '<span class="bad">&#10007; RAM lourde &amp; services en arrière-plan</span>',
+        r1_c: '<span class="mid">&mdash; Modéré</span>',
+        r2_k: 'Édition PDF, notes & outils',
+        r2_a: '<span class="ok">&#10003; 100 % Gratuit</span> (Annotations, Notes déplaçables, Signatures, Fusion/Découpe/Compression)',
+        r2_b: '<span class="bad">&#10007; Abonnement payant (Acrobat Pro)</span>',
+        r2_c: '<span class="bad">&#10007; Abonnement payant</span>',
+        r3_k: 'Assistant IA intégré',
+        r3_a: '<span class="ok">&#10003; Gemini AI intégré</span> (Votre propre clé API — 0 € d\'abonnement)',
+        r3_b: '<span class="bad">&#10007; Module payant</span>',
+        r3_c: '<span class="bad">&#10007; Module payant</span>',
+        r4_k: 'Thèmes & Mode sombre',
+        r4_a: '<span class="ok">&#10003; 7 Thèmes couleur &times; Clair / Sombre / Système</span> (instantané)',
+        r4_b: '<span class="mid">&mdash; Limité</span>',
+        r4_c: '<span class="mid">&mdash; Limité</span>',
+        r5_k: '89 langues + RTL natif',
+        r5_a: '<span class="ok">&#10003; Incluses dans 52,3 Ko</span> (changement instantané + arabe RTL)',
+        r5_b: '<span class="mid">&mdash; Packs externes lourds</span>',
+        r5_c: '<span class="mid">&mdash; Partiel</span>',
+        r6_k: 'Confidentialité hors ligne',
+        r6_a: '<span class="ok">&#10003; Moteur local 100 % hors ligne</span> (aucun envoi cloud)',
+        r6_b: '<span class="bad">&#10007; Incitations cloud &amp; télémétrie</span>',
+        r6_c: '<span class="mid">&mdash; Intégré au cloud</span>',
+        p1_t: 'Zéro surcharge Electron / OpenSSL',
+        p1_d: 'Compilé nativement en C++ avec le rendu vectoriel PDFium et WinHTTP Schannel TLS intégré à Windows — 0 Mo de DLL réseau ajoutées.',
+        p2_t: '52,3 Ko pour 89 langues',
+        p2_d: 'Les 89 traductions d\'interface sont compilées dans une archive binaire compacte <code>.apkg</code> avec bascule RTL/LTR instantanée.',
+        p3_t: 'Rendu virtualisé à la demande',
+        p3_d: 'Seules les pages visibles (+2 pages tampons) sont conservées en mémoire, libérant automatiquement les autres pour une fluidité constante.',
+        p4_t: '18/18 tests automatisés réussis',
+        p4_d: 'Les versions 64-bit (GCC 15.1) et 32-bit (GCC 8.1) réussissent toutes deux les 18 tests unitaires/UI et le démarrage isolé sans crash.',
+        gal_kicker: 'Visite guidée interactive',
+        gal_title: 'Pensé pour la clarté visuelle et la vitesse',
+        gal_sub: 'Découvrez AuraPDF en mode clair, mode sombre, Studio d\'impression, Smart Assistant et thèmes couleur en direct. Cliquez pour agrandir.',
+        tab_0: 'Smart Assistant IA',
+        tab_1: 'Lecteur (Clair)',
+        tab_2: 'Lecteur (Sombre)',
+        tab_3: 'Studio d\'impression',
+        tab_4: 'Accueil (Clair)',
+        tab_5: 'Accueil (Sombre)',
+        tab_6: 'Thème Émeraude',
+        tab_7: 'Thème Aurore Royale',
+        captions: [
+          'Lecteur PDF avec panneau Smart Assistant intégré (Gemini AI)',
+          'Lecteur PDF — Mode clair net avec défilement continu et jauge mémoire',
+          'Lecteur PDF — Mode sombre reposant pour la lecture prolongée',
+          'Studio d\'impression avec aperçu en direct (pages, orientation, format, copies et zoom)',
+          'Écran d\'accueil moderne — Violet Néon (Clair) avec accès direct aux fichiers récents',
+          'Écran d\'accueil moderne — Violet Néon (Sombre)',
+          'Thème Vert Émeraude — Changement instantané sans redémarrage',
+          'Thème Aurore Royale — Changement instantané sans redémarrage'
+        ],
+        feat_kicker: 'Tout ce dont vous avez besoin dans une app légère',
+        feat_title: 'Productivité PDF complète — Sans abonnement',
+        f1_t: 'Lecture continue ultra-fluide',
+        f1_d: 'S\'ouvre maximisé avec défilement vertical continu lissé, navigation complète au clavier, barre d\'onglets moderne et vignettes rétractables.',
+        f2_t: 'Copie directe & recherche multilingue',
+        f2_d: 'Sélectionnez et copiez avec <code>Ctrl+C</code> (normalisation Unicode NFKC arabe/français/anglais) + recherche instantanée effaçable via <code>Esc</code>.',
+        f3_t: 'Notes déplaçables & annotations',
+        f3_d: 'Surlignage, soulignement, dessin libre, zones de texte, signatures, formulaires et notes autocollantes déplaçables avec menu clic droit et Annuler/Rétablir.',
+        f4_t: 'Boîte à outils PDF 100 % locale',
+        f4_d: 'Fusionner, diviser, compresser, filigraner, convertir PDF en images et inversement, réorganiser les pages et protéger par mot de passe hors ligne.',
+        f5_t: 'Smart Assistant (Gemini AI)',
+        f5_d: 'Expliquez des concepts, résumez des chapitres, traduisez des passages et résolvez des exercices juste à côté de votre PDF avec votre clé Gemini.',
+        f6_t: 'Modes indépendants & 7 thèmes',
+        f6_d: 'Combinez librement les modes Clair, Sombre ou Automatique (Système) avec 7 palettes de couleurs appliquées instantanément sans redémarrer.',
+        f7_t: 'Studio d\'impression & Partage Windows',
+        f7_d: 'Aperçu avant impression en direct, partage natif Windows, copie de fichier <code>Ctrl+V</code> pour WhatsApp/Telegram et lecteur <code>.pdf</code> par défaut.',
+        f8_t: 'Mises à jour automatiques intégrées',
+        f8_d: 'Vérification non bloquante via GitHub Releases avec notes de version, barre de progression de téléchargement et mise à niveau fluide.',
+        dl_kicker: 'Téléchargements officiels directs',
+        dl_title: 'Télécharger AuraPDF v1.0 pour Windows',
+        dl_sub: 'Choisissez votre architecture Windows ci-dessous. Les deux installateurs incluent les 89 langues, le Studio d\'impression, les outils PDF locaux et les mises à jour automatiques.',
+        dl_x64_t: 'Windows 64-bit (x64)',
+        dl_rec: 'Recommandé',
+        dl_x64_d: 'Idéal pour tous les PC modernes Windows 10 et Windows 11 64-bit. Compilation native Qt 6 + GCC 15.1 + PDFium x64 (installateur 16,53 Mo, installé 48,29 Mo).',
+        dl_x64_btn: 'Télécharger AuraPDF_Setup_1.0_x64.exe (16,53 Mo)',
+        dl_x86_t: 'Windows 32-bit (x86)',
+        dl_leg: '32-bit classique',
+        dl_x86_d: 'Compilation native 32-bit PE32 pour les anciens PC Windows 32-bit (fonctionne aussi sur 64-bit). Fonctions identiques (installateur 14,96 Mo, installé 43,84 Mo).',
+        dl_x86_btn: 'Télécharger AuraPDF_Setup_1.0_x86.exe (14,96 Mo)',
+        copy_btn: 'Copier',
+        copied_btn: 'Copié !',
+        trust_note: '<strong>Note Windows SmartScreen :</strong> AuraPDF v1.0 étant un logiciel indépendant gratuit nouvellement publié sans certificat EV payant, Windows SmartScreen peut afficher un premier avertissement <em>« Windows a protégé votre ordinateur »</em>. Cliquez simplement sur <strong>Informations complémentaires &rarr; Exécuter quand même</strong>, et vérifiez l\'empreinte SHA-256 ci-dessus via <code>certutil -hashfile AuraPDF_Setup_1.0_x64.exe SHA256</code>.',
+        foot_repo: 'Dépôt GitHub',
+        foot_rel: 'Dernière version',
+        foot_chg: 'Journal des modifications',
+        foot_lic: 'Licence',
+        foot_iss: 'Signaler un bug / Suggérer une idée',
+        foot_copy: 'Conçu et développé par <strong>Sefiane Rabehi</strong> &bull; &copy; 2026 AuraPDF. Tous droits réservés.'
+      }
+    };
+
+    let currentLang = 'en';
+    let currentGalleryIdx = 0;
+
+    const ua = navigator.userAgent || '';
+    const isWin32Only = ua.includes('Windows') && !ua.includes('WOW64') && !ua.includes('Win64') && !ua.includes('x64');
+
+    function applyLanguage(lang) {
+      if (!TRANSLATIONS[lang]) lang = 'en';
+      currentLang = lang;
+      const t = TRANSLATIONS[lang];
+
+      document.documentElement.lang = lang;
+      document.documentElement.dir = t.dir;
+      document.title = t.pageTitle;
+
+      document.querySelectorAll('[data-i18n]').forEach(el => {
+        const key = el.dataset.i18n;
+        if (t[key] !== undefined) el.textContent = t[key];
+      });
+      document.querySelectorAll('[data-i18n-html]').forEach(el => {
+        const key = el.dataset.i18nHtml;
+        if (t[key] !== undefined) el.innerHTML = t[key];
+      });
+
+      const primaryDl = document.getElementById('heroPrimaryDl');
+      const primaryTxt = document.getElementById('heroPrimaryText');
+      if (isWin32Only) {
+        primaryDl.href = 'https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x86.exe';
+        primaryTxt.textContent = t.hero_dl_x86_primary;
+      } else {
+        primaryDl.href = 'https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x64.exe';
+        primaryTxt.textContent = t.hero_dl_x64;
+      }
+
+      document.getElementById('galleryCap').textContent = t.captions[currentGalleryIdx] || '';
+
+      document.querySelectorAll('.lang-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.lang === lang);
+      });
+
+      try { localStorage.setItem('aurapdf_site_lang', lang); } catch (_) {}
+    }
+
+    // Language switcher events
+    document.querySelectorAll('.lang-btn').forEach(btn => {
+      btn.addEventListener('click', () => applyLanguage(btn.dataset.lang));
+    });
+
     // Interactive Screenshot Switcher
     const tabs = document.querySelectorAll('#galleryTabs .tab-btn');
     const gImg = document.getElementById('galleryImg');
@@ -992,8 +1477,9 @@
       btn.addEventListener('click', () => {
         tabs.forEach(b => b.classList.remove('active'));
         btn.classList.add('active');
+        currentGalleryIdx = parseInt(btn.dataset.idx, 10) || 0;
         gImg.src = btn.dataset.src;
-        gCap.textContent = btn.dataset.cap;
+        gCap.textContent = (TRANSLATIONS[currentLang].captions || [])[currentGalleryIdx] || '';
       });
     });
 
@@ -1011,23 +1497,22 @@
     function copyHash(btn, hash) {
       if (navigator.clipboard) {
         navigator.clipboard.writeText(hash).then(() => {
-          const orig = btn.textContent;
-          btn.textContent = 'Copied!';
-          setTimeout(() => { btn.textContent = orig; }, 1800);
+          btn.textContent = TRANSLATIONS[currentLang].copied_btn;
+          setTimeout(() => { btn.textContent = TRANSLATIONS[currentLang].copy_btn; }, 1800);
         });
       }
     }
 
-    // Subtle architecture detection for Hero primary CTA
-    (function detectArch() {
-      const ua = navigator.userAgent || '';
-      const isWin32Only = ua.includes('Windows') && !ua.includes('WOW64') && !ua.includes('Win64') && !ua.includes('x64');
-      if (isWin32Only) {
-        const a = document.getElementById('heroPrimaryDl');
-        const t = document.getElementById('heroPrimaryText');
-        a.href = 'https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0/AuraPDF_Setup_1.0_x86.exe';
-        t.textContent = 'Download AuraPDF v1.0 (Windows 32-bit — 14.9 MB)';
-      }
+    // Auto-detect initial language: ?lang= > localStorage > browser language > en
+    (function initLanguage() {
+      const params = new URLSearchParams(window.location.search);
+      const q = (params.get('lang') || '').toLowerCase();
+      if (TRANSLATIONS[q]) { applyLanguage(q); return; }
+      let saved = '';
+      try { saved = localStorage.getItem('aurapdf_site_lang') || ''; } catch (_) {}
+      if (TRANSLATIONS[saved]) { applyLanguage(saved); return; }
+      const navLang = (navigator.language || 'en').slice(0, 2).toLowerCase();
+      applyLanguage(TRANSLATIONS[navLang] ? navLang : 'en');
     })();
   </script>
 </body>
