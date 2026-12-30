@@ -4,6 +4,21 @@ All notable releases and updates to **AuraPDF — Neon Edition** are documented 
 
 ---
 
+## [v1.0.1] — Neon Edition (Patch Update — December 31, 2026)
+
+Focused UI polish update in the `1.0` series for both **Windows 64-bit (`x64`)** and **Windows 32-bit (`x86`)**, also enabling live verification of the built-in **GitHub Releases Auto-Updater** directly from `v1.0`.
+
+### Installers Included
+- **`AuraPDF_Setup_1.0.1_x64.exe`** — Native 64-bit installer for Windows 10 / 11 (`x64`, recommended).
+- **`AuraPDF_Setup_1.0.1_x86.exe`** — Native 32-bit installer for 32-bit Windows systems (`x86`).
+
+### Improvements & UI Polish
+- **Clean Direct Numeric Input for Max Recent Files:** Replaced the spinbox control in **Settings → Storage & Cache** (`Max Recent Files`) with a clean numeric input field (`1–100`) without blank up/down arrow boxes, so users can simply type their preferred limit and click **Save Settings**.
+- **Consistent Spinbox Cleanup in Local PDF Tools:** Removed blank spinbox arrow boxes from numeric inputs in the PDF Tools dialog (DPI, watermark angle, and opacity) for crisp Light & Dark theme styling.
+- **Auto-Updater In-Place Verification:** Verified seamless `v1.0 → v1.0.1` detection, in-app installer download, and clean in-place upgrade over existing `v1.0` installations while preserving all user preferences, themes, and recent documents.
+
+---
+
 ## [v1.0] — Neon Edition (Initial Public Release — December 30, 2026)
 
 Official public desktop release of **AuraPDF** for Windows, shipping native installers for both **Windows 64-bit (`x64`)** and **Windows 32-bit (`x86`)**.
