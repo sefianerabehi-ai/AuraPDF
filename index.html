@@ -4,7 +4,7 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>AuraPDF — Neon Edition | Blazing-Fast Native C++ PDF Reader &amp; Editor for Windows</title>
-  <meta name="description" content="Download AuraPDF v1.0.1 (Neon Edition) for Windows 10/11 (64-bit &amp; 32-bit). Ultra-fast native C++ PDF reader &amp; editor with strict &lt;= 90 MB footprint, 16.5 MB installer, 89 languages, 7 live themes, Print Studio, and Gemini AI Smart Assistant — 100% free." />
+  <meta name="description" content="Download AuraPDF v1.0.1 (Neon Edition) for Windows (64-bit &amp; 32-bit). Ultra-fast native C++ PDF reader &amp; editor with strict &lt;= 90 MB footprint, 16.5 MB installer, 89 languages, 7 live themes, Print Studio, and Gemini AI Smart Assistant — 100% free." />
   <meta name="keywords" content="AuraPDF, PDF reader Windows, lightweight PDF editor, fast C++ PDF reader, Adobe Reader alternative, Foxit Reader alternative, free PDF annotator, Gemini AI PDF, قارئ PDF, محرر PDF مجاني, lecteur PDF Windows gratuit" />
   <meta name="author" content="Sefiane Rabehi" />
   <meta name="robots" content="index, follow" />
@@ -28,7 +28,7 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "AuraPDF — Neon Edition",
-    "operatingSystem": "Windows 10, Windows 11 (x64, x86)",
+    "operatingSystem": "Windows (x64, x86)",
     "applicationCategory": "UtilitiesApplication",
     "softwareVersion": "1.0.1",
     "fileSize": "16.53MB",
@@ -180,19 +180,33 @@
     }
 
     .nav-cta {
+      display: inline-flex;
+      align-items: center;
+      gap: 7px;
       padding: 9px 16px;
       border-radius: 12px;
       font-weight: 700;
       font-size: 0.88rem;
       color: #ffffff !important;
-      background: linear-gradient(135deg, var(--accent-1), var(--accent-2));
-      box-shadow: 0 6px 22px rgba(99, 102, 241, 0.4);
-      transition: transform 0.16s ease, box-shadow 0.16s ease;
+      background: linear-gradient(135deg, #8b5cf6 0%, #4f46e5 55%, #0ea5e9 100%);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      box-shadow: 0 6px 22px rgba(79, 70, 229, 0.42), inset 0 1px 0 rgba(255, 255, 255, 0.25);
+      transition: transform 0.18s ease, box-shadow 0.18s ease, filter 0.18s ease;
       white-space: nowrap;
     }
     .nav-cta:hover {
       transform: translateY(-1px);
-      box-shadow: 0 10px 28px rgba(99, 102, 241, 0.58);
+      box-shadow: 0 10px 28px rgba(79, 70, 229, 0.62);
+      filter: brightness(1.06);
+    }
+    .nav-cta svg {
+      width: 15px;
+      height: 15px;
+      flex-shrink: 0;
+      transition: transform 0.2s ease;
+    }
+    .nav-cta:hover svg {
+      transform: translateY(1.5px);
     }
 
     /* Hero */
@@ -246,43 +260,178 @@
       display: flex;
       flex-wrap: wrap;
       justify-content: center;
+      align-items: center;
       gap: 14px;
-      margin-bottom: 14px;
+      margin-bottom: 16px;
     }
     .btn-primary {
+      position: relative;
+      overflow: hidden;
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      padding: 15px 28px;
-      border-radius: 14px;
+      justify-content: center;
+      gap: 11px;
+      padding: 13px 22px;
+      min-height: 54px;
+      border-radius: 16px;
       font-weight: 800;
-      font-size: 1.02rem;
+      font-size: 1rem;
       color: #ffffff;
-      background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 55%, #0284c7 100%);
-      box-shadow: 0 14px 36px rgba(79, 70, 229, 0.48), inset 0 1px 0 rgba(255,255,255,0.28);
-      transition: transform 0.18s ease, box-shadow 0.18s ease;
+      background: linear-gradient(135deg, #8b5cf6 0%, #5b21b6 24%, #4f46e5 62%, #06b6d4 100%);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      box-shadow:
+        0 14px 36px rgba(79, 70, 229, 0.46),
+        0 0 0 1px rgba(139, 92, 246, 0.25),
+        inset 0 1px 0 rgba(255, 255, 255, 0.34);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), box-shadow 0.2s ease, filter 0.2s ease;
+    }
+    .btn-primary::before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: linear-gradient(110deg, transparent 22%, rgba(255, 255, 255, 0.22) 50%, transparent 78%);
+      transform: translateX(-130%);
+      transition: transform 0.65s ease;
+      pointer-events: none;
+    }
+    .btn-primary:hover::before {
+      transform: translateX(130%);
     }
     .btn-primary:hover {
-      transform: translateY(-2px);
-      box-shadow: 0 18px 44px rgba(79, 70, 229, 0.65);
+      transform: translateY(-2.5px);
+      box-shadow:
+        0 20px 46px rgba(79, 70, 229, 0.64),
+        0 0 28px rgba(34, 211, 238, 0.28),
+        inset 0 1px 0 rgba(255, 255, 255, 0.42);
+      filter: brightness(1.05);
     }
+    .btn-primary:active {
+      transform: translateY(0);
+    }
+
+    .btn-download-alt {
+      position: relative;
+      overflow: hidden;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 11px;
+      padding: 13px 22px;
+      min-height: 54px;
+      border-radius: 16px;
+      font-weight: 700;
+      font-size: 0.97rem;
+      color: #f1f5f9;
+      background: linear-gradient(135deg, rgba(99, 102, 241, 0.18) 0%, rgba(30, 41, 82, 0.68) 55%, rgba(14, 165, 233, 0.16) 100%);
+      border: 1px solid rgba(167, 139, 250, 0.36);
+      box-shadow:
+        0 10px 26px rgba(15, 23, 42, 0.45),
+        inset 0 1px 0 rgba(255, 255, 255, 0.14);
+      transition: transform 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s ease, box-shadow 0.2s ease, background 0.2s ease;
+    }
+    .btn-download-alt:hover {
+      transform: translateY(-2.5px);
+      border-color: rgba(34, 211, 238, 0.65);
+      background: linear-gradient(135deg, rgba(124, 58, 237, 0.28) 0%, rgba(37, 99, 235, 0.34) 60%, rgba(6, 182, 212, 0.24) 100%);
+      box-shadow:
+        0 16px 34px rgba(59, 130, 246, 0.32),
+        inset 0 1px 0 rgba(255, 255, 255, 0.24);
+      color: #ffffff;
+    }
+
     .btn-secondary {
       display: inline-flex;
       align-items: center;
-      gap: 10px;
-      padding: 15px 24px;
-      border-radius: 14px;
+      justify-content: center;
+      gap: 9px;
+      padding: 13px 20px;
+      min-height: 54px;
+      border-radius: 16px;
       font-weight: 700;
-      font-size: 0.96rem;
+      font-size: 0.95rem;
       color: #e2e8f0;
-      background: rgba(255, 255, 255, 0.06);
-      border: 1px solid rgba(255, 255, 255, 0.16);
-      transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease;
+      background: rgba(255, 255, 255, 0.05);
+      border: 1px solid rgba(255, 255, 255, 0.15);
+      box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+      transition: background 0.18s ease, border-color 0.18s ease, transform 0.18s ease, box-shadow 0.18s ease;
     }
     .btn-secondary:hover {
-      background: rgba(255, 255, 255, 0.12);
-      border-color: rgba(167, 139, 250, 0.55);
+      background: rgba(255, 255, 255, 0.11);
+      border-color: rgba(167, 139, 250, 0.52);
+      box-shadow: 0 10px 26px rgba(15, 23, 42, 0.45);
       transform: translateY(-2px);
+      color: #ffffff;
+    }
+
+    .dl-icon-wrap {
+      width: 30px;
+      height: 30px;
+      border-radius: 999px;
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      flex-shrink: 0;
+      background: rgba(255, 255, 255, 0.18);
+      border: 1px solid rgba(255, 255, 255, 0.26);
+      color: #ffffff;
+      transition: background 0.2s ease, transform 0.2s ease;
+    }
+    .btn-download-alt .dl-icon-wrap {
+      background: rgba(139, 92, 246, 0.22);
+      border-color: rgba(167, 139, 250, 0.42);
+      color: #a5f3fc;
+    }
+    .dl-svg {
+      width: 16px;
+      height: 16px;
+      display: block;
+    }
+    .dl-svg .dl-arrow {
+      transition: transform 0.22s cubic-bezier(0.22, 1, 0.36, 1);
+    }
+    .btn-primary:hover .dl-svg .dl-arrow,
+    .btn-download-alt:hover .dl-svg .dl-arrow {
+      transform: translateY(2px);
+    }
+    .btn-primary:hover .dl-icon-wrap {
+      background: rgba(255, 255, 255, 0.26);
+    }
+    .btn-download-alt:hover .dl-icon-wrap {
+      background: rgba(34, 211, 238, 0.22);
+      border-color: rgba(34, 211, 238, 0.55);
+      color: #ffffff;
+    }
+
+    .btn-size-pill {
+      display: inline-flex;
+      align-items: center;
+      padding: 3px 10px;
+      border-radius: 999px;
+      font-size: 0.78rem;
+      font-weight: 800;
+      letter-spacing: 0.01em;
+      direction: ltr;
+      unicode-bidi: isolate;
+      background: rgba(7, 8, 21, 0.26);
+      border: 1px solid rgba(255, 255, 255, 0.22);
+      color: #f8fafc;
+      flex-shrink: 0;
+    }
+    .btn-download-alt .btn-size-pill {
+      background: rgba(15, 23, 42, 0.55);
+      border-color: rgba(148, 163, 184, 0.30);
+      color: #cbd5e1;
+    }
+    .btn-download-alt:hover .btn-size-pill {
+      border-color: rgba(34, 211, 238, 0.45);
+      color: #e0f2fe;
+    }
+    .gh-svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      flex-shrink: 0;
+      opacity: 0.92;
     }
     .cta-meta {
       color: var(--muted);
@@ -692,7 +841,14 @@
           <button class="lang-btn" data-lang="ar">العربية</button>
           <button class="lang-btn" data-lang="fr">FR</button>
         </div>
-        <a class="nav-cta" href="#download" data-i18n="nav_cta">Download Free</a>
+        <a class="nav-cta" href="#download">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M12 4v11"></path>
+            <path d="M7.5 10.5L12 15l4.5-4.5"></path>
+            <path d="M4.5 19.5h15"></path>
+          </svg>
+          <span data-i18n="nav_cta">Download Free</span>
+        </a>
       </div>
     </div>
   </header>
@@ -702,24 +858,46 @@
     <div class="container">
       <div class="hero-badge">
         <span class="dot"></span>
-        <span data-i18n="hero_badge">v1.0.1 Official Release &bull; Windows 10 &amp; 11 (64-bit &amp; 32-bit) &bull; Freeware</span>
+        <span data-i18n="hero_badge">v1.0.1 Official Release &bull; Windows (64-bit &amp; 32-bit) &bull; Freeware</span>
       </div>
 
       <h1 data-i18n-html="hero_title">The Ultra-Fast Native C++ PDF Reader<br /><span class="grad-text">Built to Replace Bloated Suites</span></h1>
 
       <p class="hero-sub" data-i18n-html="hero_sub">
-        <strong>AuraPDF — Neon Edition</strong> launches in milliseconds, enforces a strict <strong>&le; 90 MB</strong> total footprint, unlocks <strong>100% free PDF editing &amp; draggable notes</strong>, supports <strong>89 languages</strong>, and integrates <strong>Gemini AI Smart Assistant</strong> — packed into a tiny <strong>16.5 MB</strong> Windows installer.
+        <strong>AuraPDF — Neon Edition</strong> launches in milliseconds, enforces a strict <strong class="ltr-num">&le; 90 MB</strong> total footprint, unlocks <strong>100% free PDF editing &amp; draggable notes</strong>, supports <strong>89 languages</strong>, and integrates <strong>Gemini AI Smart Assistant</strong> — packed into a tiny <strong class="ltr-num">16.5 MB</strong> Windows installer.
       </p>
 
       <div class="cta-row">
         <a id="heroPrimaryDl" class="btn-primary" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x64.exe">
-          <span>&#11015;&#65039;</span>
-          <span id="heroPrimaryText">Download AuraPDF v1.0.1 (Windows 64-bit — 16.5 MB)</span>
+          <span class="dl-icon-wrap" aria-hidden="true">
+            <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+              <g class="dl-arrow">
+                <path d="M12 4v11"></path>
+                <path d="M7.5 10.5L12 15l4.5-4.5"></path>
+              </g>
+              <path d="M4.5 19.5h15"></path>
+            </svg>
+          </span>
+          <span id="heroPrimaryText">Download AuraPDF</span>
+          <span id="heroPrimarySize" class="btn-size-pill">16.5 MB</span>
         </a>
-        <a class="btn-secondary" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe">
-          <span data-i18n="hero_dl_x86">Windows 32-bit / x86 (14.9 MB)</span>
+        <a class="btn-download-alt" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe">
+          <span class="dl-icon-wrap" aria-hidden="true">
+            <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+              <g class="dl-arrow">
+                <path d="M12 4v11"></path>
+                <path d="M7.5 10.5L12 15l4.5-4.5"></path>
+              </g>
+              <path d="M4.5 19.5h15"></path>
+            </svg>
+          </span>
+          <span data-i18n="hero_dl_x86">AuraPDF (32-bit)</span>
+          <span class="btn-size-pill" data-i18n="hero_dl_x86_size">14.9 MB</span>
         </a>
         <a class="btn-secondary" href="https://github.com/sefianerabehi-ai/AuraPDF" target="_blank" rel="noopener">
+          <svg class="gh-svg" viewBox="0 0 24 24" aria-hidden="true">
+            <path d="M12 .5C5.65.5.5 5.65.5 12c0 5.08 3.29 9.39 7.86 10.91.57.1.78-.25.78-.55 0-.27-.01-1.17-.02-2.12-3.2.7-3.88-1.36-3.88-1.36-.52-1.33-1.28-1.69-1.28-1.69-1.05-.72.08-.7.08-.7 1.16.08 1.77 1.19 1.77 1.19 1.03 1.76 2.7 1.25 3.36.96.1-.75.4-1.26.73-1.55-2.55-.29-5.24-1.28-5.24-5.68 0-1.25.45-2.28 1.19-3.08-.12-.29-.52-1.46.11-3.05 0 0 .97-.31 3.17 1.18a11 11 0 0 1 5.78 0c2.2-1.49 3.17-1.18 3.17-1.18.63 1.59.23 2.76.11 3.05.74.8 1.19 1.83 1.19 3.08 0 4.41-2.69 5.39-5.26 5.67.41.36.78 1.06.78 2.14 0 1.55-.01 2.8-.01 3.18 0 .31.21.66.79.55A11.5 11.5 0 0 0 23.5 12C23.5 5.65 18.35.5 12 .5Z"/>
+          </svg>
           <span data-i18n="hero_github">View on GitHub</span>
         </a>
       </div>
@@ -974,10 +1152,19 @@
             <h3 data-i18n="dl_x64_t">Windows 64-bit (x64)</h3>
             <span class="tag-rec" data-i18n="dl_rec">Recommended</span>
           </div>
-          <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_x64_d">Best for all modern Windows 10 &amp; Windows 11 64-bit PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.30 MB installed).</p>
-          <a class="btn-primary" style="justify-content:center;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x64.exe">
-            <span>&#11015;&#65039;</span>
-            <span data-i18n="dl_x64_btn">Download AuraPDF_Setup_1.0.1_x64.exe (16.53 MB)</span>
+          <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_x64_d">Best for all modern 64-bit Windows PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.30 MB installed).</p>
+          <a class="btn-primary" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x64.exe">
+            <span class="dl-icon-wrap" aria-hidden="true">
+              <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
+                <g class="dl-arrow">
+                  <path d="M12 4v11"></path>
+                  <path d="M7.5 10.5L12 15l4.5-4.5"></path>
+                </g>
+                <path d="M4.5 19.5h15"></path>
+              </svg>
+            </span>
+            <span data-i18n="dl_x64_btn">Download AuraPDF</span>
+            <span class="btn-size-pill" data-i18n="dl_x64_size">16.53 MB</span>
           </a>
           <div class="hash-box">
             <code title="SHA-256">SHA-256: 2B6BCF2B0AD466BD154C261B37931082906AF5D77C1C0F46E23D7DDEE4DA9CF6</code>
@@ -991,9 +1178,18 @@
             <span class="tag-leg" data-i18n="dl_leg">Legacy 32-bit</span>
           </div>
           <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_x86_d">Native 32-bit PE32 build for older 32-bit Windows machines (also runs on 64-bit Windows). Identical feature set (14.96 MB installer, 43.90 MB installed).</p>
-          <a class="btn-secondary" style="justify-content:center;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe">
-            <span>&#11015;&#65039;</span>
-            <span data-i18n="dl_x86_btn">Download AuraPDF_Setup_1.0.1_x86.exe (14.96 MB)</span>
+          <a class="btn-download-alt" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe">
+            <span class="dl-icon-wrap" aria-hidden="true">
+              <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
+                <g class="dl-arrow">
+                  <path d="M12 4v11"></path>
+                  <path d="M7.5 10.5L12 15l4.5-4.5"></path>
+                </g>
+                <path d="M4.5 19.5h15"></path>
+              </svg>
+            </span>
+            <span data-i18n="dl_x86_btn">Download AuraPDF</span>
+            <span class="btn-size-pill" data-i18n="dl_x86_size">14.96 MB</span>
           </a>
           <div class="hash-box">
             <code title="SHA-256">SHA-256: 652970EA88A977A6C94FD7E5BE289A9545EBC2F53433C8B00A2B0A146C009C8E</code>
@@ -1038,12 +1234,15 @@
         nav_features: 'Features',
         nav_download: 'Download',
         nav_cta: 'Download Free',
-        hero_badge: 'v1.0.1 Official Release • Windows 10 & 11 (64-bit & 32-bit) • Freeware',
+        hero_badge: 'v1.0.1 Official Release • Windows (64-bit & 32-bit) • Freeware',
         hero_title: 'The Ultra-Fast Native C++ PDF Reader<br /><span class="grad-text">Built to Replace Bloated Suites</span>',
-        hero_sub: '<strong>AuraPDF — Neon Edition</strong> launches in milliseconds, enforces a strict <strong>&le; 90 MB</strong> total footprint, unlocks <strong>100% free PDF editing &amp; draggable notes</strong>, supports <strong>89 languages</strong>, and integrates <strong>Gemini AI Smart Assistant</strong> — packed into a tiny <strong>16.5 MB</strong> Windows installer.',
-        hero_dl_x64: 'Download AuraPDF v1.0.1 (Windows 64-bit — 16.5 MB)',
-        hero_dl_x86_primary: 'Download AuraPDF v1.0.1 (Windows 32-bit — 14.9 MB)',
-        hero_dl_x86: 'Windows 32-bit / x86 (14.9 MB)',
+        hero_sub: '<strong>AuraPDF — Neon Edition</strong> launches in milliseconds, enforces a strict <strong class="ltr-num">&le; 90 MB</strong> total footprint, unlocks <strong>100% free PDF editing &amp; draggable notes</strong>, supports <strong>89 languages</strong>, and integrates <strong>Gemini AI Smart Assistant</strong> — packed into a tiny <strong class="ltr-num">16.5 MB</strong> Windows installer.',
+        hero_dl_x64: 'Download AuraPDF',
+        hero_dl_x64_size: '16.5 MB',
+        hero_dl_x86_primary: 'Download AuraPDF',
+        hero_dl_x86_primary_size: '14.9 MB',
+        hero_dl_x86: 'AuraPDF (32-bit)',
+        hero_dl_x86_size: '14.9 MB',
         hero_github: 'View on GitHub',
         hero_meta: 'Free for personal use &bull; Built-in GitHub auto-updates &bull; Verified SHA-256 &bull; <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0.1" target="_blank" rel="noopener">Release Notes</a>',
         stat_1: 'x64 Installer (~21× lighter)',
@@ -1143,12 +1342,14 @@
         dl_sub: 'Choose your Windows architecture below. Both installers include all 89 languages, Print Studio, offline PDF tools, and built-in auto-updates.',
         dl_x64_t: 'Windows 64-bit (x64)',
         dl_rec: 'Recommended',
-        dl_x64_d: 'Best for all modern Windows 10 & Windows 11 64-bit PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.30 MB installed).',
-        dl_x64_btn: 'Download AuraPDF_Setup_1.0.1_x64.exe (16.53 MB)',
+        dl_x64_d: 'Best for all modern 64-bit Windows PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.30 MB installed).',
+        dl_x64_btn: 'Download AuraPDF',
+        dl_x64_size: '16.53 MB',
         dl_x86_t: 'Windows 32-bit (x86)',
         dl_leg: 'Legacy 32-bit',
         dl_x86_d: 'Native 32-bit PE32 build for older 32-bit Windows machines (also runs on 64-bit Windows). Identical feature set (14.96 MB installer, 43.90 MB installed).',
-        dl_x86_btn: 'Download AuraPDF_Setup_1.0.1_x86.exe (14.96 MB)',
+        dl_x86_btn: 'Download AuraPDF',
+        dl_x86_size: '14.96 MB',
         copy_btn: 'Copy',
         copied_btn: 'Copied!',
         trust_note: '<strong>Windows SmartScreen Notice:</strong> Because AuraPDF v1.0.1 is a newly released independent freeware binary without a paid EV code-signing certificate, Windows SmartScreen may show an initial <em>"Windows protected your PC"</em> prompt. Simply click <strong>More info &rarr; Run anyway</strong>, and feel free to verify the installer\'s SHA-256 checksum above with <code>certutil -hashfile AuraPDF_Setup_1.0.1_x64.exe SHA256</code>.',
@@ -1168,12 +1369,15 @@
         nav_features: 'المميزات',
         nav_download: 'التحميل',
         nav_cta: 'تحميل مجاني',
-        hero_badge: 'الإصدار الرسمي v1.0.1 • ويندوز 10 و 11 (64-بت و 32-بت) • مجاني بالكامل',
-        hero_title: 'قارئ ومحرر PDF فائق السرعة بلغة C++<br /><span class="grad-text">صُمّم ليُغنيك عن البرامج الثقيلة والمدفوعة</span>',
-        hero_sub: 'يُقلع <strong>AuraPDF — Neon Edition</strong> في أجزاء من الثانية، ويلتزم بسقف مساحة صارم <strong>&le; 90 MB</strong>، ويمنحك <strong>تعديل PDF وملاحظات لاصقة مجانية 100%</strong>، ويدعم <strong>89 لغة</strong> مع <strong>مساعد ذكي (Gemini AI)</strong> — داخل مثبّت خفيف للغاية بحجم <strong>16.5 MB</strong> فقط.',
-        hero_dl_x64: 'تحميل AuraPDF v1.0.1 (ويندوز 64-بت — 16.5 MB)',
-        hero_dl_x86_primary: 'تحميل AuraPDF v1.0.1 (ويندوز 32-بت — 14.9 MB)',
-        hero_dl_x86: 'نسخة ويندوز 32-بت / x86 (14.9 MB)',
+        hero_badge: 'الإصدار الرسمي v1.0.1 • ويندوز (64-بت و 32-بت) • مجاني بالكامل',
+        hero_title: 'قارئ ومحرر PDF فائق السرعة بلغة <span class="ltr-num">C++</span><br /><span class="grad-text">صُمّم ليُغنيك عن البرامج الثقيلة والمدفوعة</span>',
+        hero_sub: 'يُقلع <strong>AuraPDF — Neon Edition</strong> في أجزاء من الثانية، ويلتزم بسقف مساحة صارم <strong class="ltr-num">&le; 90 MB</strong>، ويمنحك <strong>تعديل PDF وملاحظات لاصقة مجانية 100%</strong>، ويدعم <strong>89 لغة</strong> مع <strong>مساعد ذكي (Gemini AI)</strong> — داخل مثبّت خفيف للغاية بحجم <strong class="ltr-num">16.5 MB</strong> فقط.',
+        hero_dl_x64: 'تحميل AuraPDF',
+        hero_dl_x64_size: '16.5 MB',
+        hero_dl_x86_primary: 'تحميل AuraPDF',
+        hero_dl_x86_primary_size: '14.9 MB',
+        hero_dl_x86: 'AuraPDF (32-بت)',
+        hero_dl_x86_size: '14.9 MB',
         hero_github: 'عرض على GitHub',
         hero_meta: 'مجاني للاستخدام الشخصي &bull; تحديثات تلقائية مدمجة عبر GitHub &bull; بصمات SHA-256 موثّقة &bull; <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0.1" target="_blank" rel="noopener">ملاحظات الإصدار</a>',
         stat_1: 'مثبّت 64-بت (أخف بـ 21×)',
@@ -1198,7 +1402,7 @@
         th_feat: 'الميزة / البرهان الهندسي',
         th_aura: 'AuraPDF v1.0.1 (إصدار النيون)',
         r1_k: 'الانضباط في الذاكرة والمساحة',
-        r1_a: '<span class="ok">&#10003; سقف مضمون &le; 90 MB</span> (مؤشر حي + تنظيف بنقرة)',
+        r1_a: '<span class="ok">&#10003; سقف مضمون <span class="ltr-num">&le; 90 MB</span></span> (مؤشر حي + تنظيف بنقرة)',
         r1_b: '<span class="bad">&#10007; استهلاك ثقيل للذاكرة وخدمات خلفية</span>',
         r1_c: '<span class="mid">&mdash; متوسط</span>',
         r2_k: 'تعديل PDF والملاحظات والأدوات',
@@ -1273,12 +1477,14 @@
         dl_sub: 'اختر النسخة المناسبة لمعمارية جهازك أدناه. كلتا النسختين تضمان الـ 89 لغة واستوديو الطباعة وأدوات PDF المحلية والتحديث التلقائي.',
         dl_x64_t: 'ويندوز 64-بت (x64)',
         dl_rec: 'موصى به',
-        dl_x64_d: 'الأفضل لجميع أجهزة ويندوز 10 وويندوز 11 الحديثة (64-بت). بناء أصلي بـ Qt 6 + GCC 15.1 + PDFium x64 (مثبّت 16.53 MB، وبعد التثبيت 48.30 MB).',
-        dl_x64_btn: 'تحميل AuraPDF_Setup_1.0.1_x64.exe (16.53 MB)',
+        dl_x64_d: 'الأفضل لجميع أجهزة ويندوز الحديثة (64-بت). بناء أصلي بـ Qt 6 + GCC 15.1 + PDFium x64 (مثبّت 16.53 MB، وبعد التثبيت 48.30 MB).',
+        dl_x64_btn: 'تحميل AuraPDF',
+        dl_x64_size: '16.53 MB',
         dl_x86_t: 'ويندوز 32-بت (x86)',
         dl_leg: 'لأجهزة 32-بت',
         dl_x86_d: 'بناء 32-بت أصلي (PE32) للأجهزة القديمة بنظام 32-بت (ويعمل أيضاً على 64-بت) بنفس المميزات الكاملة (مثبّت 14.96 MB، وبعد التثبيت 43.90 MB).',
-        dl_x86_btn: 'تحميل AuraPDF_Setup_1.0.1_x86.exe (14.96 MB)',
+        dl_x86_btn: 'تحميل AuraPDF',
+        dl_x86_size: '14.96 MB',
         copy_btn: 'نسخ',
         copied_btn: 'تم النسخ!',
         trust_note: '<strong>ملاحظة حول Windows SmartScreen:</strong> نظراً لأن AuraPDF v1.0.1 إصدار مستقل مجاني جديد غير موقّع بشهادة EV مدفوعة، قد يُظهر ويندوز تنبيهاً أولياً بعنوان <em>"Windows protected your PC"</em>. اضغط ببساطة على <strong>More info &larr; Run anyway</strong>، ويمكنك التحقق من سلامة الملف عبر بصمة SHA-256 أعلاه بالأمر <code>certutil -hashfile AuraPDF_Setup_1.0.1_x64.exe SHA256</code>.',
@@ -1298,12 +1504,15 @@
         nav_features: 'Fonctionnalités',
         nav_download: 'Télécharger',
         nav_cta: 'Télécharger',
-        hero_badge: 'Version Officielle v1.0.1 • Windows 10 & 11 (64-bit & 32-bit) • Gratuit',
+        hero_badge: 'Version Officielle v1.0.1 • Windows (64-bit & 32-bit) • Gratuit',
         hero_title: 'Le lecteur PDF natif en C++ ultra-rapide<br /><span class="grad-text">Conçu pour remplacer les suites lourdes</span>',
-        hero_sub: '<strong>AuraPDF — Édition Néon</strong> démarre en quelques millisecondes, garantit une empreinte stricte <strong>&le; 90 Mo</strong>, offre <strong>l\'édition PDF et des notes déplaçables 100 % gratuites</strong>, prend en charge <strong>89 langues</strong> et intègre <strong>Smart Assistant (Gemini AI)</strong> — dans un installateur léger de <strong>16,5 Mo</strong>.',
-        hero_dl_x64: 'Télécharger AuraPDF v1.0.1 (Windows 64-bit — 16,5 Mo)',
-        hero_dl_x86_primary: 'Télécharger AuraPDF v1.0.1 (Windows 32-bit — 14,9 Mo)',
-        hero_dl_x86: 'Windows 32-bit / x86 (14,9 Mo)',
+        hero_sub: '<strong>AuraPDF — Édition Néon</strong> démarre en quelques millisecondes, garantit une empreinte stricte <strong class="ltr-num">&le; 90 Mo</strong>, offre <strong>l\'édition PDF et des notes déplaçables 100 % gratuites</strong>, prend en charge <strong>89 langues</strong> et intègre <strong>Smart Assistant (Gemini AI)</strong> — dans un installateur léger de <strong class="ltr-num">16,5 Mo</strong>.',
+        hero_dl_x64: 'Télécharger AuraPDF',
+        hero_dl_x64_size: '16,5 Mo',
+        hero_dl_x86_primary: 'Télécharger AuraPDF',
+        hero_dl_x86_primary_size: '14,9 Mo',
+        hero_dl_x86: 'AuraPDF (32-bit)',
+        hero_dl_x86_size: '14,9 Mo',
         hero_github: 'Voir sur GitHub',
         hero_meta: 'Gratuit pour usage personnel &bull; Mises à jour automatiques GitHub &bull; SHA-256 vérifié &bull; <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0.1" target="_blank" rel="noopener">Notes de version</a>',
         stat_1: 'Installateur x64 (~21× plus léger)',
@@ -1403,12 +1612,14 @@
         dl_sub: 'Choisissez votre architecture Windows ci-dessous. Les deux installateurs incluent les 89 langues, le Studio d\'impression, les outils PDF locaux et les mises à jour automatiques.',
         dl_x64_t: 'Windows 64-bit (x64)',
         dl_rec: 'Recommandé',
-        dl_x64_d: 'Idéal pour tous les PC modernes Windows 10 et Windows 11 64-bit. Compilation native Qt 6 + GCC 15.1 + PDFium x64 (installateur 16,53 Mo, installé 48,30 Mo).',
-        dl_x64_btn: 'Télécharger AuraPDF_Setup_1.0.1_x64.exe (16,53 Mo)',
+        dl_x64_d: 'Idéal pour tous les PC Windows 64-bit modernes. Compilation native Qt 6 + GCC 15.1 + PDFium x64 (installateur 16,53 Mo, installé 48,30 Mo).',
+        dl_x64_btn: 'Télécharger AuraPDF',
+        dl_x64_size: '16,53 Mo',
         dl_x86_t: 'Windows 32-bit (x86)',
         dl_leg: '32-bit classique',
         dl_x86_d: 'Compilation native 32-bit PE32 pour les anciens PC Windows 32-bit (fonctionne aussi sur 64-bit). Fonctions identiques (installateur 14,96 Mo, installé 43,90 Mo).',
-        dl_x86_btn: 'Télécharger AuraPDF_Setup_1.0.1_x86.exe (14,96 Mo)',
+        dl_x86_btn: 'Télécharger AuraPDF',
+        dl_x86_size: '14,96 Mo',
         copy_btn: 'Copier',
         copied_btn: 'Copié !',
         trust_note: '<strong>Note Windows SmartScreen :</strong> AuraPDF v1.0.1 étant un logiciel indépendant gratuit nouvellement publié sans certificat EV payant, Windows SmartScreen peut afficher un premier avertissement <em>« Windows a protégé votre ordinateur »</em>. Cliquez simplement sur <strong>Informations complémentaires &rarr; Exécuter quand même</strong>, et vérifiez l\'empreinte SHA-256 ci-dessus via <code>certutil -hashfile AuraPDF_Setup_1.0.1_x64.exe SHA256</code>.',
@@ -1447,12 +1658,15 @@
 
       const primaryDl = document.getElementById('heroPrimaryDl');
       const primaryTxt = document.getElementById('heroPrimaryText');
+      const primarySize = document.getElementById('heroPrimarySize');
       if (isWin32Only) {
         primaryDl.href = 'https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe';
         primaryTxt.textContent = t.hero_dl_x86_primary;
+        if (primarySize) primarySize.textContent = t.hero_dl_x86_primary_size;
       } else {
         primaryDl.href = 'https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x64.exe';
         primaryTxt.textContent = t.hero_dl_x64;
+        if (primarySize) primarySize.textContent = t.hero_dl_x64_size;
       }
 
       document.getElementById('galleryCap').textContent = t.captions[currentGalleryIdx] || '';
