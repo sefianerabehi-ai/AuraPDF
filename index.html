@@ -3,8 +3,8 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>AuraPDF — Neon Edition | Blazing-Fast Native C++ PDF Reader &amp; Editor for Windows</title>
-  <meta name="description" content="Download AuraPDF v1.0.1 (Neon Edition) for Windows (64-bit &amp; 32-bit). Ultra-fast native C++ PDF reader &amp; editor with strict &lt;= 90 MB footprint, 16.5 MB installer, 89 languages, 7 live themes, Print Studio, and Gemini AI Smart Assistant — 100% free." />
+  <title>AuraPDF — Neon Edition | Blazing-Fast Native C++ PDF Reader &amp; Editor for Windows, macOS &amp; Linux</title>
+  <meta name="description" content="Download AuraPDF v1.0.1 (Neon Edition) for Windows, macOS (Apple Silicon &amp; Intel) &amp; Linux (AppImage &amp; .deb). Ultra-fast native C++ PDF reader &amp; editor with strict &lt;= 90 MB footprint, 89 languages, 7 live themes, Print Studio, and Gemini AI Smart Assistant — 100% free." />
   <meta name="keywords" content="AuraPDF, PDF reader Windows, lightweight PDF editor, fast C++ PDF reader, Adobe Reader alternative, Foxit Reader alternative, free PDF annotator, Gemini AI PDF, قارئ PDF, محرر PDF مجاني, lecteur PDF Windows gratuit" />
   <meta name="author" content="Sefiane Rabehi" />
   <meta name="robots" content="index, follow" />
@@ -28,7 +28,7 @@
     "@context": "https://schema.org",
     "@type": "SoftwareApplication",
     "name": "AuraPDF — Neon Edition",
-    "operatingSystem": "Windows (x64, x86)",
+    "operatingSystem": "Windows, macOS, Linux",
     "applicationCategory": "UtilitiesApplication",
     "softwareVersion": "1.0.1",
     "fileSize": "16.53MB",
@@ -679,6 +679,54 @@
     .feat-card p { color: var(--muted); font-size: 0.89rem; }
 
     /* Download Section */
+    .os-tabs {
+      display: inline-flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 8px;
+      padding: 6px;
+      border-radius: 18px;
+      background: rgba(15, 23, 42, 0.72);
+      border: 1px solid rgba(167, 139, 250, 0.24);
+      margin: 0 auto 28px;
+    }
+    .os-tabs-wrap {
+      display: flex;
+      justify-content: center;
+    }
+    .os-tab {
+      display: inline-flex;
+      align-items: center;
+      gap: 9px;
+      padding: 11px 22px;
+      border-radius: 13px;
+      border: 1px solid transparent;
+      background: transparent;
+      color: #cbd5e1;
+      font-weight: 800;
+      font-size: 0.95rem;
+      cursor: pointer;
+      transition: all 0.18s ease;
+    }
+    .os-tab svg {
+      width: 18px;
+      height: 18px;
+      fill: currentColor;
+      flex-shrink: 0;
+    }
+    .os-tab:hover {
+      color: #ffffff;
+      background: rgba(255, 255, 255, 0.06);
+    }
+    .os-tab.active {
+      color: #ffffff;
+      background: linear-gradient(135deg, #7c3aed 0%, #4f46e5 55%, #0ea5e9 100%);
+      border-color: rgba(255, 255, 255, 0.24);
+      box-shadow: 0 8px 24px rgba(79, 70, 229, 0.45);
+    }
+    .os-panel { display: none; }
+    .os-panel.active { display: block; }
+
     .dl-grid {
       display: grid;
       grid-template-columns: repeat(2, 1fr);
@@ -858,7 +906,7 @@
     <div class="container">
       <div class="hero-badge">
         <span class="dot"></span>
-        <span data-i18n="hero_badge">v1.0.1 Official Release &bull; Windows (64-bit &amp; 32-bit) &bull; Freeware</span>
+        <span data-i18n="hero_badge">v1.0.1 Official Release &bull; Windows, macOS &amp; Linux &bull; Freeware</span>
       </div>
 
       <h1 data-i18n-html="hero_title">The Ultra-Fast Native C++ PDF Reader<br /><span class="grad-text">Built to Replace Bloated Suites</span></h1>
@@ -881,18 +929,15 @@
           <span id="heroPrimaryText">Download AuraPDF</span>
           <span id="heroPrimarySize" class="btn-size-pill">16.5 MB</span>
         </a>
-        <a class="btn-download-alt" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe">
+        <a class="btn-download-alt" href="#download">
           <span class="dl-icon-wrap" aria-hidden="true">
-            <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-              <g class="dl-arrow">
-                <path d="M12 4v11"></path>
-                <path d="M7.5 10.5L12 15l4.5-4.5"></path>
-              </g>
-              <path d="M4.5 19.5h15"></path>
+            <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round">
+              <rect x="3" y="4" width="18" height="12" rx="2"></rect>
+              <path d="M8 20h8"></path>
+              <path d="M12 16v4"></path>
             </svg>
           </span>
-          <span data-i18n="hero_dl_x86">AuraPDF (32-bit)</span>
-          <span class="btn-size-pill" data-i18n="hero_dl_x86_size">14.9 MB</span>
+          <span data-i18n="hero_all_os">Windows &bull; macOS &bull; Linux</span>
         </a>
         <a class="btn-secondary" href="https://github.com/sefianerabehi-ai/AuraPDF" target="_blank" rel="noopener">
           <svg class="gh-svg" viewBox="0 0 24 24" aria-hidden="true">
@@ -1137,69 +1182,168 @@
     </div>
   </section>
 
-  <!-- Download & SHA-256 Verification -->
+  <!-- Download & SHA-256 Verification (Windows, macOS & Linux) -->
   <section id="download">
     <div class="container">
       <div class="sec-head">
         <span class="sec-kicker" data-i18n="dl_kicker">Official Direct Downloads</span>
-        <h2 data-i18n="dl_title">Download AuraPDF v1.0.1 for Windows</h2>
-        <p data-i18n="dl_sub">Choose your Windows architecture below. Both installers include all 89 languages, Print Studio, offline PDF tools, and built-in auto-updates.</p>
+        <h2 data-i18n="dl_title">Download AuraPDF v1.0.1</h2>
+        <p data-i18n="dl_sub">Select your operating system below. Every native build includes all 89 languages, Print Studio, offline PDF tools, and built-in auto-updates.</p>
       </div>
 
-      <div class="dl-grid">
-        <div class="dl-card recommended">
-          <div class="dl-top">
-            <h3 data-i18n="dl_x64_t">Windows 64-bit (x64)</h3>
-            <span class="tag-rec" data-i18n="dl_rec">Recommended</span>
-          </div>
-          <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_x64_d">Best for all modern 64-bit Windows PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.30 MB installed).</p>
-          <a class="btn-primary" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x64.exe">
-            <span class="dl-icon-wrap" aria-hidden="true">
-              <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round">
-                <g class="dl-arrow">
-                  <path d="M12 4v11"></path>
-                  <path d="M7.5 10.5L12 15l4.5-4.5"></path>
-                </g>
-                <path d="M4.5 19.5h15"></path>
-              </svg>
-            </span>
-            <span data-i18n="dl_x64_btn">Download AuraPDF</span>
-            <span class="btn-size-pill" data-i18n="dl_x64_size">16.53 MB</span>
-          </a>
-          <div class="hash-box">
-            <code title="SHA-256">SHA-256: 2B6BCF2B0AD466BD154C261B37931082906AF5D77C1C0F46E23D7DDEE4DA9CF6</code>
-            <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, '2B6BCF2B0AD466BD154C261B37931082906AF5D77C1C0F46E23D7DDEE4DA9CF6')">Copy</button>
-          </div>
-        </div>
-
-        <div class="dl-card">
-          <div class="dl-top">
-            <h3 data-i18n="dl_x86_t">Windows 32-bit (x86)</h3>
-            <span class="tag-leg" data-i18n="dl_leg">Legacy 32-bit</span>
-          </div>
-          <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_x86_d">Native 32-bit PE32 build for older 32-bit Windows machines (also runs on 64-bit Windows). Identical feature set (14.96 MB installer, 43.90 MB installed).</p>
-          <a class="btn-download-alt" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe">
-            <span class="dl-icon-wrap" aria-hidden="true">
-              <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round">
-                <g class="dl-arrow">
-                  <path d="M12 4v11"></path>
-                  <path d="M7.5 10.5L12 15l4.5-4.5"></path>
-                </g>
-                <path d="M4.5 19.5h15"></path>
-              </svg>
-            </span>
-            <span data-i18n="dl_x86_btn">Download AuraPDF</span>
-            <span class="btn-size-pill" data-i18n="dl_x86_size">14.96 MB</span>
-          </a>
-          <div class="hash-box">
-            <code title="SHA-256">SHA-256: 652970EA88A977A6C94FD7E5BE289A9545EBC2F53433C8B00A2B0A146C009C8E</code>
-            <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, '652970EA88A977A6C94FD7E5BE289A9545EBC2F53433C8B00A2B0A146C009C8E')">Copy</button>
-          </div>
+      <div class="os-tabs-wrap">
+        <div class="os-tabs" role="tablist" aria-label="Operating System">
+          <button class="os-tab active" data-os="windows" role="tab" aria-selected="true">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M2 3.5l8.8-1.2v8.5H2V3.5zm9.9-1.4L22 .7v10.1H11.9V2.1zM2 12.2h8.8v8.6L2 19.6v-7.4zm9.9 0H22v10.1l-10.1-1.4v-8.7z"/></svg>
+            <span data-i18n="os_win">Windows</span>
+          </button>
+          <button class="os-tab" data-os="macos" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.81-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M15.97 6.33c.64-.78 1.08-1.86.96-2.94-.93.04-2.06.62-2.72 1.4-.58.68-1.1 1.79-.96 2.84 1.04.08 2.09-.52 2.72-1.3z"/></svg>
+            <span data-i18n="os_mac">macOS</span>
+          </button>
+          <button class="os-tab" data-os="linux" role="tab" aria-selected="false">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 2C9.5 2 8.2 4.1 8.2 6.8c0 1.3.2 2.5-.5 3.7-1.2 2-2.7 4-2.7 6.4 0 1.5.7 2.7 1.9 3.3.5.3 1.2.4 1.9.4.8 0 1.5-.3 2.1-.6h2.2c.6.3 1.3.6 2.1.6.7 0 1.4-.1 1.9-.4 1.2-.6 1.9-1.8 1.9-3.3 0-2.4-1.5-4.4-2.7-6.4-.7-1.2-.5-2.4-.5-3.7C15.8 4.1 14.5 2 12 2zm-1.6 4.8a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8zm3.2 0a.9.9 0 1 1 0 1.8.9.9 0 0 1 0-1.8zM12 9.4c1 0 1.9.5 1.9 1.1s-.9 1.2-1.9 1.2-1.9-.6-1.9-1.2.9-1.1 1.9-1.1z"/></svg>
+            <span data-i18n="os_linux">Linux</span>
+          </button>
         </div>
       </div>
 
-      <div class="trust-note" data-i18n-html="trust_note">
-        <strong>Windows SmartScreen Notice:</strong> Because AuraPDF v1.0.1 is a newly released independent freeware binary without a paid EV code-signing certificate, Windows SmartScreen may show an initial <em>"Windows protected your PC"</em> prompt. Simply click <strong>More info &rarr; Run anyway</strong>, and feel free to verify the installer's SHA-256 checksum above with <code>certutil -hashfile AuraPDF_Setup_1.0.1_x64.exe SHA256</code>.
+      <!-- WINDOWS PANEL -->
+      <div id="os-panel-windows" class="os-panel active">
+        <div class="dl-grid">
+          <div class="dl-card recommended">
+            <div class="dl-top">
+              <h3 data-i18n="dl_x64_t">Windows 64-bit (x64)</h3>
+              <span class="tag-rec" data-i18n="dl_rec">Recommended</span>
+            </div>
+            <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_x64_d">Best for all modern 64-bit Windows PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.30 MB installed).</p>
+            <a class="btn-primary" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x64.exe">
+              <span class="dl-icon-wrap" aria-hidden="true">
+                <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g class="dl-arrow"><path d="M12 4v11"></path><path d="M7.5 10.5L12 15l4.5-4.5"></path></g><path d="M4.5 19.5h15"></path></svg>
+              </span>
+              <span data-i18n="dl_x64_btn">Download AuraPDF</span>
+              <span class="btn-size-pill" data-i18n="dl_x64_size">16.53 MB</span>
+            </a>
+            <div class="hash-box">
+              <code title="SHA-256">SHA-256: 2B6BCF2B0AD466BD154C261B37931082906AF5D77C1C0F46E23D7DDEE4DA9CF6</code>
+              <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, '2B6BCF2B0AD466BD154C261B37931082906AF5D77C1C0F46E23D7DDEE4DA9CF6')">Copy</button>
+            </div>
+          </div>
+
+          <div class="dl-card">
+            <div class="dl-top">
+              <h3 data-i18n="dl_x86_t">Windows 32-bit (x86)</h3>
+              <span class="tag-leg" data-i18n="dl_leg">Legacy 32-bit</span>
+            </div>
+            <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_x86_d">Native 32-bit PE32 build for older 32-bit Windows machines (also runs on 64-bit Windows). Identical feature set (14.96 MB installer, 43.90 MB installed).</p>
+            <a class="btn-download-alt" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe">
+              <span class="dl-icon-wrap" aria-hidden="true">
+                <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><g class="dl-arrow"><path d="M12 4v11"></path><path d="M7.5 10.5L12 15l4.5-4.5"></path></g><path d="M4.5 19.5h15"></path></svg>
+              </span>
+              <span data-i18n="dl_x86_btn">Download AuraPDF</span>
+              <span class="btn-size-pill" data-i18n="dl_x86_size">14.96 MB</span>
+            </a>
+            <div class="hash-box">
+              <code title="SHA-256">SHA-256: 652970EA88A977A6C94FD7E5BE289A9545EBC2F53433C8B00A2B0A146C009C8E</code>
+              <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, '652970EA88A977A6C94FD7E5BE289A9545EBC2F53433C8B00A2B0A146C009C8E')">Copy</button>
+            </div>
+          </div>
+        </div>
+        <div class="trust-note" data-i18n-html="trust_note">
+          <strong>Windows SmartScreen Notice:</strong> Because AuraPDF v1.0.1 is a newly released independent freeware binary without a paid EV code-signing certificate, Windows SmartScreen may show an initial <em>"Windows protected your PC"</em> prompt. Simply click <strong>More info &rarr; Run anyway</strong>, and feel free to verify the installer's SHA-256 checksum above with <code>certutil -hashfile AuraPDF_Setup_1.0.1_x64.exe SHA256</code>.
+        </div>
+      </div>
+
+      <!-- MACOS PANEL -->
+      <div id="os-panel-macos" class="os-panel">
+        <div class="dl-grid">
+          <div class="dl-card recommended">
+            <div class="dl-top">
+              <h3 data-i18n="dl_mac_arm_t">macOS Apple Silicon (M1 / M2 / M3 / M4)</h3>
+              <span class="tag-rec" data-i18n="dl_rec">Recommended</span>
+            </div>
+            <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_mac_arm_d">Native arm64 macOS .app inside drag-to-Applications .dmg. Ultra-compact 33.88 MB bundle with Finder PDF integration, native TLS &amp; 18/18 tests passed.</p>
+            <a class="btn-primary" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_macOS_arm64.dmg">
+              <span class="dl-icon-wrap" aria-hidden="true">
+                <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g class="dl-arrow"><path d="M12 4v11"></path><path d="M7.5 10.5L12 15l4.5-4.5"></path></g><path d="M4.5 19.5h15"></path></svg>
+              </span>
+              <span data-i18n="dl_x64_btn">Download AuraPDF</span>
+              <span class="btn-size-pill" data-i18n="dl_mac_arm_size">15.42 MB</span>
+            </a>
+            <div class="hash-box">
+              <code title="SHA-256">SHA-256: 657FB99CB6C35EDCE9B2713469A6CC65367B2781BA4903B00B143C7B97BEB0F9</code>
+              <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, '657FB99CB6C35EDCE9B2713469A6CC65367B2781BA4903B00B143C7B97BEB0F9')">Copy</button>
+            </div>
+          </div>
+
+          <div class="dl-card">
+            <div class="dl-top">
+              <h3 data-i18n="dl_mac_x64_t">macOS Intel (x64)</h3>
+              <span class="tag-leg" data-i18n="dl_mac_intel_tag">Intel Mac</span>
+            </div>
+            <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_mac_x64_d">Native x86_64 macOS .app inside drag-to-Applications .dmg for Intel-based Macs. Lean 36.15 MB bundle with identical features &amp; 18/18 tests passed.</p>
+            <a class="btn-download-alt" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_macOS_x64.dmg">
+              <span class="dl-icon-wrap" aria-hidden="true">
+                <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><g class="dl-arrow"><path d="M12 4v11"></path><path d="M7.5 10.5L12 15l4.5-4.5"></path></g><path d="M4.5 19.5h15"></path></svg>
+              </span>
+              <span data-i18n="dl_x86_btn">Download AuraPDF</span>
+              <span class="btn-size-pill" data-i18n="dl_mac_x64_size">16.99 MB</span>
+            </a>
+            <div class="hash-box">
+              <code title="SHA-256">SHA-256: 7D867ACE82B2CE09D33BAABB3A88348DA5CCAADCB510203B7BA9C8FEFE13F938</code>
+              <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, '7D867ACE82B2CE09D33BAABB3A88348DA5CCAADCB510203B7BA9C8FEFE13F938')">Copy</button>
+            </div>
+          </div>
+        </div>
+        <div class="trust-note" data-i18n-html="trust_note_mac">
+          <strong>macOS Gatekeeper Notice:</strong> Open the <code>.dmg</code> and drag <strong>AuraPDF.app</strong> into <strong>Applications</strong>. Because AuraPDF is an independent unsigned freeware app, on first launch right-click <strong>AuraPDF.app &rarr; Open</strong> (or run <code>xattr -cr /Applications/AuraPDF.app</code> once in Terminal).
+        </div>
+      </div>
+
+      <!-- LINUX PANEL -->
+      <div id="os-panel-linux" class="os-panel">
+        <div class="dl-grid">
+          <div class="dl-card recommended">
+            <div class="dl-top">
+              <h3 data-i18n="dl_lin_app_t">Linux Universal (AppImage)</h3>
+              <span class="tag-rec" data-i18n="dl_lin_all">All Distros</span>
+            </div>
+            <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_lin_app_d">Self-contained portable x86_64 AppImage for Ubuntu, Fedora, Arch, Linux Mint &amp; more. Runs immediately with zero dependencies (36.67 MB total).</p>
+            <a class="btn-primary" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_linux_x86_64.AppImage">
+              <span class="dl-icon-wrap" aria-hidden="true">
+                <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><g class="dl-arrow"><path d="M12 4v11"></path><path d="M7.5 10.5L12 15l4.5-4.5"></path></g><path d="M4.5 19.5h15"></path></svg>
+              </span>
+              <span data-i18n="dl_x64_btn">Download AuraPDF</span>
+              <span class="btn-size-pill" data-i18n="dl_lin_app_size">36.67 MB</span>
+            </a>
+            <div class="hash-box">
+              <code title="SHA-256">SHA-256: 013794F2FCC66D5561ADD220842096ACACE094DBB3D678FBF29E9A8DDC99B459</code>
+              <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, '013794F2FCC66D5561ADD220842096ACACE094DBB3D678FBF29E9A8DDC99B459')">Copy</button>
+            </div>
+          </div>
+
+          <div class="dl-card">
+            <div class="dl-top">
+              <h3 data-i18n="dl_lin_deb_t">Linux Ubuntu / Debian (.deb)</h3>
+              <span class="tag-leg" data-i18n="dl_lin_deb_tag">Ultra-Compact</span>
+            </div>
+            <p style="color: var(--muted); font-size: 0.92rem;" data-i18n="dl_lin_deb_d">Tiny native APT package using your system Qt 6 libraries, with automatic desktop icon &amp; PDF file-type registration (only 3.76 MB download).</p>
+            <a class="btn-download-alt" style="width:100%;" href="https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_linux_amd64.deb">
+              <span class="dl-icon-wrap" aria-hidden="true">
+                <svg class="dl-svg" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.3" stroke-linecap="round" stroke-linejoin="round"><g class="dl-arrow"><path d="M12 4v11"></path><path d="M7.5 10.5L12 15l4.5-4.5"></path></g><path d="M4.5 19.5h15"></path></svg>
+              </span>
+              <span data-i18n="dl_x86_btn">Download AuraPDF</span>
+              <span class="btn-size-pill" data-i18n="dl_lin_deb_size">3.76 MB</span>
+            </a>
+            <div class="hash-box">
+              <code title="SHA-256">SHA-256: F45CC88F54777BDCB1E38F3FC51A491FE73A9C9BB9D248DAA5C3BE9E939DD24F</code>
+              <button class="copy-btn" data-i18n="copy_btn" onclick="copyHash(this, 'F45CC88F54777BDCB1E38F3FC51A491FE73A9C9BB9D248DAA5C3BE9E939DD24F')">Copy</button>
+            </div>
+          </div>
+        </div>
+        <div class="trust-note" data-i18n-html="trust_note_linux">
+          <strong>Linux Quick Start:</strong> For AppImage run <code>chmod +x AuraPDF_1.0.1_linux_x86_64.AppImage &amp;&amp; ./AuraPDF_1.0.1_linux_x86_64.AppImage</code>. For Ubuntu/Debian run <code>sudo apt install ./AuraPDF_1.0.1_linux_amd64.deb</code>.
+        </div>
       </div>
     </div>
   </section>
@@ -1227,22 +1371,25 @@
     const TRANSLATIONS = {
       en: {
         dir: 'ltr',
-        pageTitle: 'AuraPDF — Neon Edition | Blazing-Fast Native C++ PDF Reader & Editor for Windows',
+        pageTitle: 'AuraPDF — Neon Edition | Blazing-Fast Native C++ PDF Reader & Editor for Windows, macOS & Linux',
         nav_why: 'Why AuraPDF',
         nav_proof: 'Proof & Stats',
         nav_shots: 'Screenshots',
         nav_features: 'Features',
         nav_download: 'Download',
         nav_cta: 'Download Free',
-        hero_badge: 'v1.0.1 Official Release • Windows (64-bit & 32-bit) • Freeware',
+        hero_badge: 'v1.0.1 Official Release • Windows, macOS & Linux • Freeware',
         hero_title: 'The Ultra-Fast Native C++ PDF Reader<br /><span class="grad-text">Built to Replace Bloated Suites</span>',
-        hero_sub: '<strong>AuraPDF — Neon Edition</strong> launches in milliseconds, enforces a strict <strong class="ltr-num">&le; 90 MB</strong> total footprint, unlocks <strong>100% free PDF editing &amp; draggable notes</strong>, supports <strong>89 languages</strong>, and integrates <strong>Gemini AI Smart Assistant</strong> — packed into a tiny <strong class="ltr-num">16.5 MB</strong> Windows installer.',
+        hero_sub: '<strong>AuraPDF — Neon Edition</strong> launches in milliseconds, enforces a strict <strong class="ltr-num">&le; 90 MB</strong> total footprint, unlocks <strong>100% free PDF editing &amp; draggable notes</strong>, supports <strong>89 languages</strong>, and integrates <strong>Gemini AI Smart Assistant</strong> — natively on <strong>Windows, macOS &amp; Linux</strong>.',
         hero_dl_x64: 'Download AuraPDF',
         hero_dl_x64_size: '16.5 MB',
         hero_dl_x86_primary: 'Download AuraPDF',
         hero_dl_x86_primary_size: '14.9 MB',
-        hero_dl_x86: 'AuraPDF (32-bit)',
-        hero_dl_x86_size: '14.9 MB',
+        hero_dl_mac: 'Download AuraPDF',
+        hero_dl_mac_size: '15.4 MB',
+        hero_dl_linux: 'Download AuraPDF',
+        hero_dl_linux_size: '36.7 MB',
+        hero_all_os: 'Windows • macOS • Linux',
         hero_github: 'View on GitHub',
         hero_meta: 'Free for personal use &bull; Built-in GitHub auto-updates &bull; Verified SHA-256 &bull; <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0.1" target="_blank" rel="noopener">Release Notes</a>',
         stat_1: 'x64 Installer (~21× lighter)',
@@ -1338,8 +1485,11 @@
         f8_t: 'Built-In Auto-Updater',
         f8_d: 'Non-blocking startup checks against GitHub Releases notify you of future versions with release notes, live download progress, and clean in-place upgrades.',
         dl_kicker: 'Official Direct Downloads',
-        dl_title: 'Download AuraPDF v1.0.1 for Windows',
-        dl_sub: 'Choose your Windows architecture below. Both installers include all 89 languages, Print Studio, offline PDF tools, and built-in auto-updates.',
+        dl_title: 'Download AuraPDF v1.0.1',
+        dl_sub: 'Select your operating system below. Every native build includes all 89 languages, Print Studio, offline PDF tools, and built-in auto-updates.',
+        os_win: 'Windows',
+        os_mac: 'macOS',
+        os_linux: 'Linux',
         dl_x64_t: 'Windows 64-bit (x64)',
         dl_rec: 'Recommended',
         dl_x64_d: 'Best for all modern 64-bit Windows PCs. Native Qt 6 + GCC 15.1 + PDFium x64 build (16.53 MB installer, 48.30 MB installed).',
@@ -1350,9 +1500,26 @@
         dl_x86_d: 'Native 32-bit PE32 build for older 32-bit Windows machines (also runs on 64-bit Windows). Identical feature set (14.96 MB installer, 43.90 MB installed).',
         dl_x86_btn: 'Download AuraPDF',
         dl_x86_size: '14.96 MB',
+        dl_mac_arm_t: 'macOS Apple Silicon (M1 / M2 / M3 / M4)',
+        dl_mac_arm_d: 'Native arm64 macOS .app inside drag-to-Applications .dmg. Ultra-compact 33.88 MB bundle with Finder PDF integration, native TLS & 18/18 tests passed.',
+        dl_mac_arm_size: '15.42 MB',
+        dl_mac_x64_t: 'macOS Intel (x64)',
+        dl_mac_intel_tag: 'Intel Mac',
+        dl_mac_x64_d: 'Native x86_64 macOS .app inside drag-to-Applications .dmg for Intel-based Macs. Lean 36.15 MB bundle with identical features & 18/18 tests passed.',
+        dl_mac_x64_size: '16.99 MB',
+        dl_lin_app_t: 'Linux Universal (AppImage)',
+        dl_lin_all: 'All Distros',
+        dl_lin_app_d: 'Self-contained portable x86_64 AppImage for Ubuntu, Fedora, Arch, Linux Mint & more. Runs immediately with zero dependencies (36.67 MB total).',
+        dl_lin_app_size: '36.67 MB',
+        dl_lin_deb_t: 'Linux Ubuntu / Debian (.deb)',
+        dl_lin_deb_tag: 'Ultra-Compact',
+        dl_lin_deb_d: 'Tiny native APT package using your system Qt 6 libraries, with automatic desktop icon & PDF file-type registration (only 3.76 MB download).',
+        dl_lin_deb_size: '3.76 MB',
         copy_btn: 'Copy',
         copied_btn: 'Copied!',
         trust_note: '<strong>Windows SmartScreen Notice:</strong> Because AuraPDF v1.0.1 is a newly released independent freeware binary without a paid EV code-signing certificate, Windows SmartScreen may show an initial <em>"Windows protected your PC"</em> prompt. Simply click <strong>More info &rarr; Run anyway</strong>, and feel free to verify the installer\'s SHA-256 checksum above with <code>certutil -hashfile AuraPDF_Setup_1.0.1_x64.exe SHA256</code>.',
+        trust_note_mac: '<strong>macOS Gatekeeper Notice:</strong> Open the <code>.dmg</code> and drag <strong>AuraPDF.app</strong> into <strong>Applications</strong>. Because AuraPDF is an independent unsigned freeware app, on first launch right-click <strong>AuraPDF.app &rarr; Open</strong> (or run <code>xattr -cr /Applications/AuraPDF.app</code> once in Terminal).',
+        trust_note_linux: '<strong>Linux Quick Start:</strong> For AppImage run <code>chmod +x AuraPDF_1.0.1_linux_x86_64.AppImage &amp;&amp; ./AuraPDF_1.0.1_linux_x86_64.AppImage</code>. For Ubuntu/Debian run <code>sudo apt install ./AuraPDF_1.0.1_linux_amd64.deb</code>.',
         foot_repo: 'GitHub Repository',
         foot_rel: 'Latest Release',
         foot_chg: 'Changelog',
@@ -1362,22 +1529,25 @@
       },
       ar: {
         dir: 'rtl',
-        pageTitle: 'AuraPDF — إصدار النيون | أسرع قارئ ومحرر PDF مكتبي بلغة C++ لنظام ويندوز',
+        pageTitle: 'AuraPDF — إصدار النيون | أسرع قارئ ومحرر PDF مكتبي بلغة C++ لويندوز وماك ولينكس',
         nav_why: 'لماذا AuraPDF',
         nav_proof: 'البراهين والإحصائيات',
         nav_shots: 'لقطات الشاشة',
         nav_features: 'المميزات',
         nav_download: 'التحميل',
         nav_cta: 'تحميل مجاني',
-        hero_badge: 'الإصدار الرسمي v1.0.1 • ويندوز (64-بت و 32-بت) • مجاني بالكامل',
+        hero_badge: 'الإصدار الرسمي v1.0.1 • ويندوز، ماك (macOS) ولينكس • مجاني بالكامل',
         hero_title: 'قارئ ومحرر PDF فائق السرعة بلغة <span class="ltr-num">C++</span><br /><span class="grad-text">صُمّم ليُغنيك عن البرامج الثقيلة والمدفوعة</span>',
-        hero_sub: 'يُقلع <strong>AuraPDF — Neon Edition</strong> في أجزاء من الثانية، ويلتزم بسقف مساحة صارم <strong class="ltr-num">&le; 90 MB</strong>، ويمنحك <strong>تعديل PDF وملاحظات لاصقة مجانية 100%</strong>، ويدعم <strong>89 لغة</strong> مع <strong>مساعد ذكي (Gemini AI)</strong> — داخل مثبّت خفيف للغاية بحجم <strong class="ltr-num">16.5 MB</strong> فقط.',
+        hero_sub: 'يُقلع <strong>AuraPDF — Neon Edition</strong> في أجزاء من الثانية، ويلتزم بسقف مساحة صارم <strong class="ltr-num">&le; 90 MB</strong>، ويمنحك <strong>تعديل PDF وملاحظات لاصقة مجانية 100%</strong>، ويدعم <strong>89 لغة</strong> مع <strong>مساعد ذكي (Gemini AI)</strong> — بنسخ أصلية لـ <strong>ويندوز وماك ولينكس</strong>.',
         hero_dl_x64: 'تحميل AuraPDF',
         hero_dl_x64_size: '16.5 MB',
         hero_dl_x86_primary: 'تحميل AuraPDF',
         hero_dl_x86_primary_size: '14.9 MB',
-        hero_dl_x86: 'AuraPDF (32-بت)',
-        hero_dl_x86_size: '14.9 MB',
+        hero_dl_mac: 'تحميل AuraPDF',
+        hero_dl_mac_size: '15.4 MB',
+        hero_dl_linux: 'تحميل AuraPDF',
+        hero_dl_linux_size: '36.7 MB',
+        hero_all_os: 'ويندوز • ماك • لينكس',
         hero_github: 'عرض على GitHub',
         hero_meta: 'مجاني للاستخدام الشخصي &bull; تحديثات تلقائية مدمجة عبر GitHub &bull; بصمات SHA-256 موثّقة &bull; <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0.1" target="_blank" rel="noopener">ملاحظات الإصدار</a>',
         stat_1: 'مثبّت 64-بت (أخف بـ 21×)',
@@ -1473,8 +1643,11 @@
         f8_t: 'تحديثات تلقائية مدمجة',
         f8_d: 'فحص غير معطّل في الخلفية عبر GitHub Releases يُعلمك بالإصدارات الجديدة مع ملاحظات التحديث وشريط تنزيل حي وترقية سلسة.',
         dl_kicker: 'روابط التحميل الرسمية المباشرة',
-        dl_title: 'حمّل AuraPDF v1.0.1 لنظام ويندوز',
-        dl_sub: 'اختر النسخة المناسبة لمعمارية جهازك أدناه. كلتا النسختين تضمان الـ 89 لغة واستوديو الطباعة وأدوات PDF المحلية والتحديث التلقائي.',
+        dl_title: 'حمّل AuraPDF v1.0.1',
+        dl_sub: 'اختر نظام التشغيل المناسب لجهازك أدناه. جميع النسخ تضم الـ 89 لغة واستوديو الطباعة وأدوات PDF المحلية والتحديث التلقائي.',
+        os_win: 'ويندوز',
+        os_mac: 'ماك (macOS)',
+        os_linux: 'لينكس',
         dl_x64_t: 'ويندوز 64-بت (x64)',
         dl_rec: 'موصى به',
         dl_x64_d: 'الأفضل لجميع أجهزة ويندوز الحديثة (64-بت). بناء أصلي بـ Qt 6 + GCC 15.1 + PDFium x64 (مثبّت 16.53 MB، وبعد التثبيت 48.30 MB).',
@@ -1485,9 +1658,26 @@
         dl_x86_d: 'بناء 32-بت أصلي (PE32) للأجهزة القديمة بنظام 32-بت (ويعمل أيضاً على 64-بت) بنفس المميزات الكاملة (مثبّت 14.96 MB، وبعد التثبيت 43.90 MB).',
         dl_x86_btn: 'تحميل AuraPDF',
         dl_x86_size: '14.96 MB',
+        dl_mac_arm_t: 'ماك Apple Silicon (M1 / M2 / M3 / M4)',
+        dl_mac_arm_d: 'حزمة macOS arm64 أصلية داخل ملف .dmg (اسحب إلى Applications). حجم التطبيق 33.88 MB فقط مع دعم Finder و TLS الأصلي واجتياز 18/18 اختباراً.',
+        dl_mac_arm_size: '15.42 MB',
+        dl_mac_x64_t: 'ماك بمعالج Intel (x64)',
+        dl_mac_intel_tag: 'لأجهزة Intel Mac',
+        dl_mac_x64_d: 'حزمة x86_64 أصلية داخل .dmg لأجهزة Mac بمعالجات Intel. حجم خفيف 36.15 MB بنفس المميزات الكاملة واجتياز 18/18 اختباراً.',
+        dl_mac_x64_size: '16.99 MB',
+        dl_lin_app_t: 'لينكس الشامل (AppImage)',
+        dl_lin_all: 'لكل التوزيعات',
+        dl_lin_app_d: 'حزمة محمولة x86_64 تعمل فوراً على Ubuntu و Fedora و Arch و Mint وغيرها بدون تثبيت أي مكتبات إضافية (36.67 MB فقط).',
+        dl_lin_app_size: '36.67 MB',
+        dl_lin_deb_t: 'لينكس Ubuntu / Debian (.deb)',
+        dl_lin_deb_tag: 'خفيف للغاية',
+        dl_lin_deb_d: 'حزمة APT أصلية فائقة الصغر تعتمد على مكتبات Qt 6 بالنظام مع تسجيل تلقائي لأيقونة البرنامج وملفات PDF (حجم التحميل 3.76 MB فقط).',
+        dl_lin_deb_size: '3.76 MB',
         copy_btn: 'نسخ',
         copied_btn: 'تم النسخ!',
         trust_note: '<strong>ملاحظة حول Windows SmartScreen:</strong> نظراً لأن AuraPDF v1.0.1 إصدار مستقل مجاني جديد غير موقّع بشهادة EV مدفوعة، قد يُظهر ويندوز تنبيهاً أولياً بعنوان <em>"Windows protected your PC"</em>. اضغط ببساطة على <strong>More info &larr; Run anyway</strong>، ويمكنك التحقق من سلامة الملف عبر بصمة SHA-256 أعلاه بالأمر <code>certutil -hashfile AuraPDF_Setup_1.0.1_x64.exe SHA256</code>.',
+        trust_note_mac: '<strong>ملاحظة حول macOS Gatekeeper:</strong> افتح ملف <code>.dmg</code> واسحب <strong>AuraPDF.app</strong> إلى مجلد <strong>Applications</strong>. عند التشغيل لأول مرة، انقر بزر الفأرة الأيمن على <strong>AuraPDF.app &larr; Open</strong> (أو نفّذ الأمر <code>xattr -cr /Applications/AuraPDF.app</code> مرة واحدة في Terminal).',
+        trust_note_linux: '<strong>التشغيل السريع على لينكس:</strong> لنسخة AppImage نفّذ <code>chmod +x AuraPDF_1.0.1_linux_x86_64.AppImage &amp;&amp; ./AuraPDF_1.0.1_linux_x86_64.AppImage</code>، ولنسخة Ubuntu/Debian نفّذ <code>sudo apt install ./AuraPDF_1.0.1_linux_amd64.deb</code>.',
         foot_repo: 'مستودع GitHub',
         foot_rel: 'أحدث إصدار',
         foot_chg: 'سجل التغييرات',
@@ -1497,22 +1687,25 @@
       },
       fr: {
         dir: 'ltr',
-        pageTitle: 'AuraPDF — Édition Néon | Lecteur & Éditeur PDF C++ Ultra-Rapide pour Windows',
+        pageTitle: 'AuraPDF — Édition Néon | Lecteur & Éditeur PDF C++ Ultra-Rapide pour Windows, macOS & Linux',
         nav_why: 'Pourquoi AuraPDF',
         nav_proof: 'Preuves & Stats',
         nav_shots: 'Captures',
         nav_features: 'Fonctionnalités',
         nav_download: 'Télécharger',
         nav_cta: 'Télécharger',
-        hero_badge: 'Version Officielle v1.0.1 • Windows (64-bit & 32-bit) • Gratuit',
+        hero_badge: 'Version Officielle v1.0.1 • Windows, macOS & Linux • Gratuit',
         hero_title: 'Le lecteur PDF natif en C++ ultra-rapide<br /><span class="grad-text">Conçu pour remplacer les suites lourdes</span>',
-        hero_sub: '<strong>AuraPDF — Édition Néon</strong> démarre en quelques millisecondes, garantit une empreinte stricte <strong class="ltr-num">&le; 90 Mo</strong>, offre <strong>l\'édition PDF et des notes déplaçables 100 % gratuites</strong>, prend en charge <strong>89 langues</strong> et intègre <strong>Smart Assistant (Gemini AI)</strong> — dans un installateur léger de <strong class="ltr-num">16,5 Mo</strong>.',
+        hero_sub: '<strong>AuraPDF — Édition Néon</strong> démarre en quelques millisecondes, garantit une empreinte stricte <strong class="ltr-num">&le; 90 Mo</strong>, offre <strong>l\'édition PDF et des notes déplaçables 100 % gratuites</strong>, prend en charge <strong>89 langues</strong> et intègre <strong>Smart Assistant (Gemini AI)</strong> — en natif sur <strong>Windows, macOS &amp; Linux</strong>.',
         hero_dl_x64: 'Télécharger AuraPDF',
         hero_dl_x64_size: '16,5 Mo',
         hero_dl_x86_primary: 'Télécharger AuraPDF',
         hero_dl_x86_primary_size: '14,9 Mo',
-        hero_dl_x86: 'AuraPDF (32-bit)',
-        hero_dl_x86_size: '14,9 Mo',
+        hero_dl_mac: 'Télécharger AuraPDF',
+        hero_dl_mac_size: '15,4 Mo',
+        hero_dl_linux: 'Télécharger AuraPDF',
+        hero_dl_linux_size: '36,7 Mo',
+        hero_all_os: 'Windows • macOS • Linux',
         hero_github: 'Voir sur GitHub',
         hero_meta: 'Gratuit pour usage personnel &bull; Mises à jour automatiques GitHub &bull; SHA-256 vérifié &bull; <a href="https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0.1" target="_blank" rel="noopener">Notes de version</a>',
         stat_1: 'Installateur x64 (~21× plus léger)',
@@ -1608,8 +1801,11 @@
         f8_t: 'Mises à jour automatiques intégrées',
         f8_d: 'Vérification non bloquante via GitHub Releases avec notes de version, barre de progression de téléchargement et mise à niveau fluide.',
         dl_kicker: 'Téléchargements officiels directs',
-        dl_title: 'Télécharger AuraPDF v1.0.1 pour Windows',
-        dl_sub: 'Choisissez votre architecture Windows ci-dessous. Les deux installateurs incluent les 89 langues, le Studio d\'impression, les outils PDF locaux et les mises à jour automatiques.',
+        dl_title: 'Télécharger AuraPDF v1.0.1',
+        dl_sub: 'Sélectionnez votre système ci-dessous. Chaque version native inclut les 89 langues, le Studio d\'impression, les outils PDF locaux et les mises à jour automatiques.',
+        os_win: 'Windows',
+        os_mac: 'macOS',
+        os_linux: 'Linux',
         dl_x64_t: 'Windows 64-bit (x64)',
         dl_rec: 'Recommandé',
         dl_x64_d: 'Idéal pour tous les PC Windows 64-bit modernes. Compilation native Qt 6 + GCC 15.1 + PDFium x64 (installateur 16,53 Mo, installé 48,30 Mo).',
@@ -1620,9 +1816,26 @@
         dl_x86_d: 'Compilation native 32-bit PE32 pour les anciens PC Windows 32-bit (fonctionne aussi sur 64-bit). Fonctions identiques (installateur 14,96 Mo, installé 43,90 Mo).',
         dl_x86_btn: 'Télécharger AuraPDF',
         dl_x86_size: '14,96 Mo',
+        dl_mac_arm_t: 'macOS Apple Silicon (M1 / M2 / M3 / M4)',
+        dl_mac_arm_d: 'Application native arm64 dans un .dmg (glisser dans Applications). Bundle ultra-léger de 33,88 Mo avec intégration Finder & 18/18 tests réussis.',
+        dl_mac_arm_size: '15,42 Mo',
+        dl_mac_x64_t: 'macOS Intel (x64)',
+        dl_mac_intel_tag: 'Mac Intel',
+        dl_mac_x64_d: 'Application native x86_64 dans un .dmg pour Mac Intel. Bundle compact de 36,15 Mo avec toutes les fonctions & 18/18 tests réussis.',
+        dl_mac_x64_size: '16,99 Mo',
+        dl_lin_app_t: 'Linux Universel (AppImage)',
+        dl_lin_all: 'Toutes distros',
+        dl_lin_app_d: 'AppImage portable x86_64 autonome pour Ubuntu, Fedora, Arch, Linux Mint et plus. Fonctionne immédiatement sans dépendance (36,67 Mo).',
+        dl_lin_app_size: '36,67 Mo',
+        dl_lin_deb_t: 'Linux Ubuntu / Debian (.deb)',
+        dl_lin_deb_tag: 'Ultra-Compact',
+        dl_lin_deb_d: 'Paquet APT natif ultra-léger utilisant le Qt 6 système, avec icône bureau et association PDF automatiques (seulement 3,76 Mo).',
+        dl_lin_deb_size: '3,76 Mo',
         copy_btn: 'Copier',
         copied_btn: 'Copié !',
         trust_note: '<strong>Note Windows SmartScreen :</strong> AuraPDF v1.0.1 étant un logiciel indépendant gratuit nouvellement publié sans certificat EV payant, Windows SmartScreen peut afficher un premier avertissement <em>« Windows a protégé votre ordinateur »</em>. Cliquez simplement sur <strong>Informations complémentaires &rarr; Exécuter quand même</strong>, et vérifiez l\'empreinte SHA-256 ci-dessus via <code>certutil -hashfile AuraPDF_Setup_1.0.1_x64.exe SHA256</code>.',
+        trust_note_mac: '<strong>Note macOS Gatekeeper :</strong> Ouvrez le <code>.dmg</code> et glissez <strong>AuraPDF.app</strong> dans <strong>Applications</strong>. Au premier lancement, faites un clic droit sur <strong>AuraPDF.app &rarr; Ouvrir</strong> (ou exécutez <code>xattr -cr /Applications/AuraPDF.app</code> une fois dans le Terminal).',
+        trust_note_linux: '<strong>Démarrage rapide Linux :</strong> Pour AppImage lancez <code>chmod +x AuraPDF_1.0.1_linux_x86_64.AppImage &amp;&amp; ./AuraPDF_1.0.1_linux_x86_64.AppImage</code>. Pour Ubuntu/Debian lancez <code>sudo apt install ./AuraPDF_1.0.1_linux_amd64.deb</code>.',
         foot_repo: 'Dépôt GitHub',
         foot_rel: 'Dernière version',
         foot_chg: 'Journal des modifications',
@@ -1636,7 +1849,27 @@
     let currentGalleryIdx = 0;
 
     const ua = navigator.userAgent || '';
+    const isMacOS = /Macintosh|Mac OS X/i.test(ua) && !/iPhone|iPad/i.test(ua);
+    const isLinuxOS = /Linux/i.test(ua) && !/Android/i.test(ua);
     const isWin32Only = ua.includes('Windows') && !ua.includes('WOW64') && !ua.includes('Win64') && !ua.includes('x64');
+    let currentOs = isMacOS ? 'macos' : (isLinuxOS ? 'linux' : 'windows');
+
+    function selectOsTab(os) {
+      currentOs = os;
+      document.querySelectorAll('.os-tab').forEach(btn => {
+        const active = btn.dataset.os === os;
+        btn.classList.toggle('active', active);
+        btn.setAttribute('aria-selected', active ? 'true' : 'false');
+      });
+      document.querySelectorAll('.os-panel').forEach(panel => {
+        panel.classList.toggle('active', panel.id === 'os-panel-' + os);
+      });
+    }
+
+    document.querySelectorAll('.os-tab').forEach(btn => {
+      btn.addEventListener('click', () => selectOsTab(btn.dataset.os));
+    });
+    selectOsTab(currentOs);
 
     function applyLanguage(lang) {
       if (!TRANSLATIONS[lang]) lang = 'en';
@@ -1659,7 +1892,15 @@
       const primaryDl = document.getElementById('heroPrimaryDl');
       const primaryTxt = document.getElementById('heroPrimaryText');
       const primarySize = document.getElementById('heroPrimarySize');
-      if (isWin32Only) {
+      if (isMacOS) {
+        primaryDl.href = 'https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_macOS_arm64.dmg';
+        primaryTxt.textContent = t.hero_dl_mac;
+        if (primarySize) primarySize.textContent = t.hero_dl_mac_size;
+      } else if (isLinuxOS) {
+        primaryDl.href = 'https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_linux_x86_64.AppImage';
+        primaryTxt.textContent = t.hero_dl_linux;
+        if (primarySize) primarySize.textContent = t.hero_dl_linux_size;
+      } else if (isWin32Only) {
         primaryDl.href = 'https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe';
         primaryTxt.textContent = t.hero_dl_x86_primary;
         if (primarySize) primarySize.textContent = t.hero_dl_x86_primary_size;

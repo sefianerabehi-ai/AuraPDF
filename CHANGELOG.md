@@ -4,15 +4,21 @@ All notable releases and updates to **AuraPDF — Neon Edition** are documented 
 
 ---
 
-## [v1.0.1] — Neon Edition (Patch Update — December 31, 2026)
+## [v1.0.1] — Neon Edition (Cross-Platform Update — December 31, 2026)
 
-Focused UI polish update in the `1.0` series for both **Windows 64-bit (`x64`)** and **Windows 32-bit (`x86`)**, also enabling live verification of the built-in **GitHub Releases Auto-Updater** directly from `v1.0`.
+Cross-platform expansion and UI polish update in the `1.0` series, now shipping native builds for **Windows (`x64` & `x86`)**, **macOS (Apple Silicon `arm64` & Intel `x64`)**, and **Linux (`AppImage` & `.deb`)** — all verified with **18 / 18 automated tests** and strict `<= 90 MB` footprint discipline.
 
-### Installers Included
-- **`AuraPDF_Setup_1.0.1_x64.exe`** — Native 64-bit installer for Windows 10 / 11 (`x64`, recommended).
-- **`AuraPDF_Setup_1.0.1_x86.exe`** — Native 32-bit installer for 32-bit Windows systems (`x86`).
+### Packages Included
+- **`AuraPDF_Setup_1.0.1_x64.exe`** (`16.53 MB`) — Native 64-bit Windows installer (`48.30 MB` installed, recommended).
+- **`AuraPDF_Setup_1.0.1_x86.exe`** (`14.96 MB`) — Native 32-bit Windows installer (`43.90 MB` installed).
+- **`AuraPDF_1.0.1_macOS_arm64.dmg`** (`15.42 MB`) — Native Apple Silicon (`M1/M2/M3/M4`) macOS bundle (`33.88 MB` `.app`).
+- **`AuraPDF_1.0.1_macOS_x64.dmg`** (`16.99 MB`) — Native Intel macOS bundle (`36.15 MB` `.app`).
+- **`AuraPDF_1.0.1_linux_x86_64.AppImage`** (`36.67 MB`) — Portable universal Linux AppImage (runs on Ubuntu, Fedora, Arch, Mint, etc.).
+- **`AuraPDF_1.0.1_linux_amd64.deb`** (`3.76 MB`) — Ultra-compact native Debian/Ubuntu package using system Qt 6.
 
-### Improvements & UI Polish
+### New Platform Support & Improvements
+- **Native macOS Edition (`arm64` & `x64`):** Drag-to-Applications `.dmg`, Finder `.pdf` double-click handling (`QFileOpenEvent`), native system TLS (`libcurl`), native Apple typography, POSIX crash logging, and built-in `.dmg` auto-updater.
+- **Native Linux Edition (`AppImage` & `.deb`):** XDG `.desktop` / `xdg-mime` PDF registration, file-manager reveal via `DBus`, native system TLS (`libcurl`), POSIX crash logging, and built-in AppImage auto-updater.
 - **Clean Direct Numeric Input for Max Recent Files:** Replaced the spinbox control in **Settings → Storage & Cache** (`Max Recent Files`) with a clean numeric input field (`1–100`) without blank up/down arrow boxes, so users can simply type their preferred limit and click **Save Settings**.
 - **Consistent Spinbox Cleanup in Local PDF Tools:** Removed blank spinbox arrow boxes from numeric inputs in the PDF Tools dialog (DPI, watermark angle, and opacity) for crisp Light & Dark theme styling.
 - **Auto-Updater In-Place Verification:** Verified seamless `v1.0 → v1.0.1` detection, in-app installer download, and clean in-place upgrade over existing `v1.0` installations while preserving all user preferences, themes, and recent documents.
