@@ -4,6 +4,26 @@ All notable releases and updates to **AuraPDF — Neon Edition** are documented 
 
 ---
 
+## [v1.0.2] — Neon Edition (Responsive UI, DPI Scaling & Cross-Platform Update — January 1, 2027)
+
+Stability, responsiveness, and high-DPI scaling update shipping native builds for **Windows (`x64` & `x86`)**, **macOS (Apple Silicon `arm64` & Intel `x64`)**, and **Linux (`AppImage` & `.deb`)** — all verified with **19 / 19 automated tests** and strict `<= 90 MB` footprint gates.
+
+### Packages Included
+- **`AuraPDF_Setup_1.0.2_x64.exe`** (`16.53 MB`) — Native 64-bit Windows installer (`48.32 MB` installed, recommended).
+- **`AuraPDF_Setup_1.0.2_x86.exe`** (`14.97 MB`) — Native 32-bit Windows installer (`43.92 MB` installed).
+- **`AuraPDF_1.0.2_macOS_arm64.dmg`** (`15.43 MB`) — Native Apple Silicon (`M1/M2/M3/M4`) macOS bundle.
+- **`AuraPDF_1.0.2_macOS_x64.dmg`** (`16.99 MB`) — Native Intel macOS bundle.
+- **`AuraPDF_1.0.2_linux_x86_64.AppImage`** (`36.67 MB`) — Portable universal Linux AppImage.
+- **`AuraPDF_1.0.2_linux_amd64.deb`** (`3.77 MB`) — Ultra-compact native Debian/Ubuntu package using system Qt 6.
+
+### Highlights
+- **AI Assistant Sidebar (Zero Overlap Guarantee):** Rebuilt the Smart Assistant welcome area with a strict vertical flex layout (`fixed header`, `scrollable middle body`, `pinned footer`) so welcome content and action cards never overlap on short or narrow viewports.
+- **Adaptive Layout Across All Resolutions & Split-Screen:** Added a frameless horizontal-scroll reader toolbar with wheel support, responsive `< 1400px` compact and `< 860px` narrow breakpoints, dynamic tab width scaling, flexible sidebar/storage bar sizing, and relaxed minimum bounds (`560×400`) across all 89 languages (RTL Arabic & long LTR strings).
+- **Full Windows Per-Monitor V2 DPI Awareness:** Embedded an `asInvoker` manifest (`PerMonitorV2`, UTF-8, long-path aware) with dynamic `WM_DPICHANGED` and `WM_GETMINMAXINFO` work-area handling.
+- **Automated Multi-Viewport Verification:** Added `testResponsiveViewportsAndAiSidebarZeroOverlap` verifying `640×720`, `960×540`, `1280×720`, `1366×768`, `1536×864`, and `1920×1080` across Arabic (RTL), English (LTR), and German (LTR) in Light & Dark modes (`19 / 19 PASS` on every platform).
+
+---
+
 ## [v1.0.1] — Neon Edition (Cross-Platform Update — December 31, 2026)
 
 Cross-platform expansion and UI polish update in the `1.0` series, now shipping native builds for **Windows (`x64` & `x86`)**, **macOS (Apple Silicon `arm64` & Intel `x64`)**, and **Linux (`AppImage` & `.deb`)** — all verified with **18 / 18 automated tests** and strict `<= 90 MB` footprint discipline.
