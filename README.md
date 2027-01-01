@@ -160,15 +160,15 @@ Choose the native package for your operating system:
 
 | Platform | Recommended For | Package File | Size | SHA-256 (Prefix) | Download |
 | :--- | :--- | :--- | :---: | :---: | :---: |
-| **Windows 64-bit (`x64`)** *(Recommended)* | Modern 64-bit Windows PCs | `AuraPDF_Setup_1.0.1_x64.exe` | **16.53 MB** | `2B6BCF2B...4DA9CF6` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x64.exe) |
-| **Windows 32-bit (`x86`)** | 32-bit Windows PCs | `AuraPDF_Setup_1.0.1_x86.exe` | **14.96 MB** | `652970EA...6C009C8E` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe) |
-| **macOS Apple Silicon (`arm64`)** | Mac with Apple M1 / M2 / M3 / M4 chip | `AuraPDF_1.0.1_macOS_arm64.dmg` | **15.42 MB** | `657FB99C...7BEB0F9` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_macOS_arm64.dmg) |
-| **macOS Intel (`x64`)** | Intel-based Mac | `AuraPDF_1.0.1_macOS_x64.dmg` | **16.99 MB** | `7D867ACE...FE13F938` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_macOS_x64.dmg) |
-| **Linux Universal (`AppImage`)** | Ubuntu, Fedora, Arch, Mint & all x86_64 distros | `AuraPDF_1.0.1_linux_x86_64.AppImage` | **36.67 MB** | `013794F2...C99B459` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_linux_x86_64.AppImage) |
-| **Linux Ubuntu / Debian (`.deb`)** | Native APT package (uses system Qt 6) | `AuraPDF_1.0.1_linux_amd64.deb` | **3.76 MB** | `F45CC88F...939DD24F` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_linux_amd64.deb) |
+| **Windows 64-bit (`x64`)** *(Recommended)* | Modern 64-bit Windows PCs | `AuraPDF_Setup_1.0.1_x64.exe` | **16.53 MB** | `A9847DE0...0CAB240` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x64.exe) |
+| **Windows 32-bit (`x86`)** | 32-bit Windows PCs | `AuraPDF_Setup_1.0.1_x86.exe` | **14.97 MB** | `A0985A46...F02857FA` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_Setup_1.0.1_x86.exe) |
+| **macOS Apple Silicon (`arm64`)** | Mac with Apple M1 / M2 / M3 / M4 chip | `AuraPDF_1.0.1_macOS_arm64.dmg` | **15.43 MB** | `24BA2563...CB6444BD` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_macOS_arm64.dmg) |
+| **macOS Intel (`x64`)** | Intel-based Mac | `AuraPDF_1.0.1_macOS_x64.dmg` | **16.99 MB** | `BACE9BE7...976087EA` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_macOS_x64.dmg) |
+| **Linux Universal (`AppImage`)** | Ubuntu, Fedora, Arch, Mint & all x86_64 distros | `AuraPDF_1.0.1_linux_x86_64.AppImage` | **36.67 MB** | `5CC38C3F...AA860949` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_linux_x86_64.AppImage) |
+| **Linux Ubuntu / Debian (`.deb`)** | Native APT package (uses system Qt 6) | `AuraPDF_1.0.1_linux_amd64.deb` | **3.77 MB** | `0A423D44...6A66CC6F` | [⬇️ Download](https://github.com/sefianerabehi-ai/AuraPDF/releases/download/v1.0.1/AuraPDF_1.0.1_linux_amd64.deb) |
 
 > **Full Checksums & Verification:** Complete SHA-256 hashes are published on the [v1.0.1 Release page](https://github.com/sefianerabehi-ai/AuraPDF/releases/tag/v1.0.1) and on the [Official Website](https://aurapdf-three.vercel.app/).
-> **Automated Quality Proof:** All 6 builds across Windows, macOS (`arm64` & `x64`), and Linux passed **`18 / 18` automated unit & UI tests** (`90 / 90` total passes).
+> **Automated Quality Proof:** All 6 builds across Windows, macOS (`arm64` & `x64`), and Linux passed **`19 / 19` automated unit & UI tests** (`95 / 95` total passes).
 
 ---
 
