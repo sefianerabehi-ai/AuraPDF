@@ -4,6 +4,27 @@ All notable releases and updates to **AuraPDF — Neon Edition** are documented 
 
 ---
 
+## [v1.0.3] — Neon Edition (Fluid 8K Toolbar, Full Settings Labels & 4-Part Updater — January 1, 2027)
+
+Major UI polish and scaling update shipping native builds for **Windows (`x64` & `x86`)**, **macOS (Apple Silicon `arm64` & Intel `x64`)**, and **Linux (`AppImage` & `.deb`)** — all verified with **19 / 19 automated tests** and strict `<= 90 MB` footprint gates.
+
+### Packages Included
+- **`AuraPDF_Setup_1.0.3_x64.exe`** (`16.53 MB`) — Native 64-bit Windows installer (`48.33 MB` installed, recommended).
+- **`AuraPDF_Setup_1.0.3_x86.exe`** (`14.97 MB`) — Native 32-bit Windows installer (`43.94 MB` installed).
+- **`AuraPDF_1.0.3_macOS_arm64.dmg`** (`15.44 MB`) — Native Apple Silicon (`M1/M2/M3/M4`) macOS bundle.
+- **`AuraPDF_1.0.3_macOS_x64.dmg`** (`17.00 MB`) — Native Intel macOS bundle.
+- **`AuraPDF_1.0.3_linux_x86_64.AppImage`** (`36.68 MB`) — Portable universal Linux AppImage.
+- **`AuraPDF_1.0.3_linux_amd64.deb`** (`3.77 MB`) — Ultra-compact native Debian/Ubuntu package using system Qt 6.
+
+### Highlights
+- **Edge-to-Edge Fluid Reader Toolbar (Small Screens → 4K → 8K):** Eliminated empty white gaps between toolbar groups and scaled button sizes, icons, zoom capsule, **Smart Assistant** capsule, and typography smoothly across 6 tiers (`sm`, `md`, `lg`, `xl`, `4k`, `8k`).
+- **Full Settings Sidebar Labels (Zero Truncation):** Dynamically sizes the Settings category sidebar from actual localized font metrics (`Qt::ElideNone` + word-wrap fallback) across languages.
+- **Top Header Filename & Icon Separation:** Fixed filename overlap against app/PDF icons with fixed-size icons, `max-width: 220px` middle-elision, and full-name hover tooltip.
+- **Smart Assistant Sidebar Polish:** Full unclipped header title and balanced vertical spacing displaying all 4 quick-action buttons cleanly at standard laptop/desktop heights (with fallback scroll on very short windows).
+- **4-Part Semantic Version Auto-Updater:** Added `build` component comparison (`major.minor.patch.build`) so future updates like `v1.0.3.1` are detected automatically.
+
+---
+
 ## [v1.0.2] — Neon Edition (Responsive UI, DPI Scaling & Cross-Platform Update — January 1, 2027)
 
 Stability, responsiveness, and high-DPI scaling update shipping native builds for **Windows (`x64` & `x86`)**, **macOS (Apple Silicon `arm64` & Intel `x64`)**, and **Linux (`AppImage` & `.deb`)** — all verified with **19 / 19 automated tests** and strict `<= 90 MB` footprint gates.
